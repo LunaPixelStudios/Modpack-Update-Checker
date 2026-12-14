@@ -1,8 +1,5 @@
 This update replaces FTB Quests with Waybound, a brand new questing mod! Moog's Nether Structures also got a major update, adding six new Nether structures!
 
-
-## Mod Changes
-
 ### Added
 - [Bigger End Cities](https://www.curseforge.com/minecraft/mc-mods/bigger-end-cities)
 - [Easy Building](https://www.curseforge.com/minecraft/mc-mods/easy-building)
@@ -17,6 +14,20 @@ This update replaces FTB Quests with Waybound, a brand new questing mod! Moog's 
 - [Sodium/Embeddium Extras](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras)
 - [Sodium/Embeddium Options Mod Compat](https://www.curseforge.com/minecraft/mc-mods/sodium-embeddium-options-mod-compat)
 - [Waybound [Quests & Story]](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story)
+
+## Fixes
+- Fix server crash when copper golem fully oxidizes (Friends&Foes)
+- Fix multiple crashes including one from wearing GeckoLib armour with the glowing effect (GeckoLib)
+- Fix older saved gear losing its enchantments and names (Collective)
+- Fix server crash from accessing client-only classes (Subtle Effects)
+- Fix crash with Storage Drawers and broken Point-Of-Interest blocks for Friends and Foes (Every Compat (Wood Good))
+- Fix birds despawning after leaving and returning to the area (Hybrid Birds)
+
+## Updates
+- Add six new Nether structures including the Crimson Manor, Warped Citadel, Warped Tower, Crimson Library, Giant Ribcage and Hanging Spire (MNS - Moog's Nether Structures)
+- Add treasure maps in structure chests leading to rare landmarks, new railway station with extended track, and advancements for discovering structures (MVS - Moog's Voyager Structures)
+- Add maps, new loot and advancements for End structures, with previously empty chests now holding rewards (MES - Moog's End Structures)
+- Add dynamic colored lighting from dropped items and special entities (Complementary Shaders - Reimagined)
 
 ### Updated
 - [ Sweety's Items (Alex's Mobs)](https://www.curseforge.com/minecraft/texture-packs/sweetys-items-alexs-mobs): 1.0 [1.20] to 2.0 [1.20]
@@ -117,17 +128,3 @@ This update replaces FTB Quests with Waybound, a brand new questing mod! Moog's 
 - [Pack Analytics](https://www.curseforge.com/minecraft/mc-mods/pack-analytics)
 - [Quests Freeze Fix](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-freeze-fix)
 - [Xenon](https://www.curseforge.com/minecraft/mc-mods/xenon)
-
-## Fixes
-- Fix server crash when copper golem fully oxidizes (Friends&Foes)
-- Fix multiple crashes including one from wearing GeckoLib armour with the glowing effect (GeckoLib)
-- Fix older saved gear losing its enchantments and names (Collective)
-- Fix server crash from accessing client-only classes (Subtle Effects)
-- Fix crash with Storage Drawers and broken Point-Of-Interest blocks for Friends and Foes (Every Compat (Wood Good))
-- Fix birds despawning after leaving and returning to the area (Hybrid Birds)
-
-## Updates
-- Add six new Nether structures including the Crimson Manor, Warped Citadel, Warped Tower, Crimson Library, Giant Ribcage and Hanging Spire (MNS - Moog's Nether Structures)
-- Add treasure maps in structure chests leading to rare landmarks, new railway station with extended track, and advancements for discovering structures (MVS - Moog's Voyager Structures)
-- Add maps, new loot and advancements for End structures, with previously empty chests now holding rewards (MES - Moog's End Structures)
-- Add dynamic colored lighting from dropped items and special entities (Complementary Shaders - Reimagined)
