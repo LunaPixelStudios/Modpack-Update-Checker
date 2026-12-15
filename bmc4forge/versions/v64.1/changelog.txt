@@ -1,0 +1,13 @@
+## Mod Changes
+
+### Added
+- [VillagersPlus (Forge)](https://www.curseforge.com/minecraft/mc-mods/villagersplus-forge)
+- [VillagersTradingPlus](https://www.curseforge.com/minecraft/mc-mods/villagerstradingplus)
+
+### Updated
+- [Collective](https://www.curseforge.com/minecraft/mc-mods/collective): 8.97 to 8.99
+- [ImmediatelyFast](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast): 1.5.5 to 1.5.6
+- [Iris & Oculus Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions): 1.5.1 to 1.5.2
+- [MezzConfig](https://www.curseforge.com/minecraft/mc-mods/mezzconfig): 0.7.3 to 0.7.4
+- [Waybound [Quests & Story]](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story): 2.2 to 2.3
+- [XaeroPlus](https://www.curseforge.com/minecraft/mc-mods/xaeroplus): 2.37.3 to 2.37.4
