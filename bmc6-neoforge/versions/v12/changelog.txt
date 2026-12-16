@@ -1,0 +1,108 @@
+### [Holiday Update]
+This update adds winter themed mods, like improved snow and seasons, ice caves, and seasonal resourcepacks for chests and mobs.
+
+Moog's Structures also got a big update, adding six new structures in the Nether and four new in the End to explore, with new treasure maps!
+
+## Mod Changes
+
+### Added
+- [Immersive Seasons: Global snow coverage for Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/immersive-seasons)
+- [Hendrix's Better Christmas Chests](https://www.curseforge.com/minecraft/mc-mods/hendrixs-better-christmas-chests)
+- [Sweaters](https://www.curseforge.com/minecraft/mc-mods/sweaters)
+- [Soft Imprints](https://www.curseforge.com/minecraft/mc-mods/snow-imprints)
+- [Ice Caves: Backported](https://www.curseforge.com/minecraft/mc-mods/ice-caves-backported)
+- [Healing Campfire](https://www.curseforge.com/minecraft/mc-mods/healing-campfire)
+- [Modpack Changelogs](https://www.curseforge.com/minecraft/mc-mods/modpack-changelogs)
+
+### Updated
+- [[EMF] Entity Model Features [Fabric & Forge]](https://www.curseforge.com/minecraft/mc-mods/entity-model-features): 3.3.15 to 3.3.16
+- [[ETF] Entity Texture Features - [Fabric & Forge]](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric): 7.2.8 to 7.2.9
+- [Advanced Core Info (ACI)](https://www.curseforge.com/minecraft/mc-mods/advanced-core-info): 1.6 to 1.7
+- [Advanced Loot Info (ALI)](https://www.curseforge.com/minecraft/mc-mods/advanced-loot-info): 2.6 to 3.0
+- [BadOptimizations](https://www.curseforge.com/minecraft/mc-mods/badoptimizations): 3.0.1 to 3.0.2
+- [Balm](https://www.curseforge.com/minecraft/mc-mods/balm): 26.1.2.15 to 26.1.2.16
+- [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty): 26.1.2.0.16 to 26.1.2.0.21
+- [Chat Animation [Smooth Chat]](https://www.curseforge.com/minecraft/mc-mods/chatanimation): 1.3.5 to 1.3.6
+- [Client Tweaks](https://www.curseforge.com/minecraft/mc-mods/client-tweaks): 26.1.2.8 to 26.1.2.9
+- [Cloth Config API (Fabric/Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/cloth-config): v26.1.154 to v26.1.170
+- [Collective](https://www.curseforge.com/minecraft/mc-mods/collective): 8.88 to 9.0
+- [Complementary Shaders - Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined): r5.10 to r5.10.1
+- [Drippy Early Loading Module](https://www.curseforge.com/minecraft/mc-mods/drippy-early-loading-module): v3.1.5 to v3.2.1
+- [Drippy Loading Screen](https://www.curseforge.com/minecraft/mc-mods/drippy-loading-screen): v3.1.5 to v3.2.1
+- [Ecologics](https://www.curseforge.com/minecraft/mc-mods/ecologics): 2.5.9 to 2.5.10
+- [Entity Culling Fabric/Forge](https://www.curseforge.com/minecraft/mc-mods/entityculling): 1.12.2 to 1.12.3
+- [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches): 1.11.2-r5.10 to 1.11.7-r5.10.1
+- [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu): v3.11.0 to v3.11.2
+- [Fast Async World Save[Forge/Neo/Fabric]](https://www.curseforge.com/minecraft/mc-mods/fast-async-world-save-forge-fabric): 2.6 to 2.7
+- [Fast IP Ping](https://www.curseforge.com/minecraft/mc-mods/fast-ip-ping): v1.0.12 to v1.0.13
+- [Fragrant Flowers: Expanded](https://www.curseforge.com/minecraft/texture-packs/fragrant-flowers-expanded): v1.1.1 to v1.1.2
+- [Fresh Animations: Extensions](https://www.curseforge.com/minecraft/texture-packs/fresh-animations-extensions): 1.10.1 to 1.10.3
+- [Friends&Foes (Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge): 5.0.6 to 5.0.8
+- [Fusion (Connected Textures)](https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures): 1.3.16 to 1.3.17.1
+- [Glassential Renewed](https://www.curseforge.com/minecraft/mc-mods/glassential-renewed): 5.0.2 to 5.0.4
+- [Gnetum](https://www.curseforge.com/minecraft/mc-mods/gnetum): 4.6.5 to 4.7.0
+- [ImmediatelyFast](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast): 1.15.3 to 1.15.4
+- [Iris & Oculus Search](https://www.curseforge.com/minecraft/mc-mods/iris-search): 1.8.4 to 1.9.0
+- [Iris/Oculus Shader Folder](https://www.curseforge.com/minecraft/mc-mods/iris-shader-folder): 1.4.4 to 1.4.5
+- [Kotlin for Forge](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge): 6.5 to 6.6
+- [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights): 4.11.2 to 4.11.3
+- [LibTooltips](https://www.curseforge.com/minecraft/mc-mods/libtooltips): 2.3.2 to 4.0
+- [Living Wind](https://www.curseforge.com/minecraft/mc-mods/living-wind): v1.4 to v1.5
+- [MBS - Moog's Bountiful Structures](https://www.curseforge.com/minecraft/mc-mods/mbs-moogs-bountiful-structures): MBS 1.0.10-1.21 to Moog's Bountiful Structures 1.1.0-1.21
+- [MES - Moog's End Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures): 2.1 to 2.2
+- [MidnightLib](https://www.curseforge.com/minecraft/mc-mods/midnightlib): 1.10.0 to 1.10.1
+- [Mining Speed Tooltips](https://www.curseforge.com/minecraft/mc-mods/mining-speed-tooltips): 2.0.0 to 2.0.1
+- [MMV - Moog's Missing Villages](https://www.curseforge.com/minecraft/mc-mods/mmv-moogs-missing-villages): 2.2.0 to 2.3.1
+- [MNS - Moog's Nether Structures](https://www.curseforge.com/minecraft/mc-mods/mns-moogs-nether-structures): 3.1 to 3.2
+- [Modonomicon](https://www.curseforge.com/minecraft/mc-mods/modonomicon): 2.23.1 to 2.25.0
+- [Moog's Structure Lib (moogs_structures)](https://www.curseforge.com/minecraft/mc-mods/moogs-structure-lib): 3.4.2 to 4.1.1
+- [MSS - Moog's Soaring Structures](https://www.curseforge.com/minecraft/mc-mods/mss-moogs-soaring-structures): 2.2.0 to 2.3.1
+- [MTR - Moog's Temples Reimagined](https://www.curseforge.com/minecraft/mc-mods/mtr-moogs-temples-reimagined): 2.0.4 to 2.1.1
+- [MVS - Moog's Voyager Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures): 5.1.3 to 5.2.1
+- [Particle Rain](https://www.curseforge.com/minecraft/mc-mods/particle-rain): v4.0.4 to v4.0.5
+- [Particular ✨ Reforged](https://www.curseforge.com/minecraft/mc-mods/particular-reforged): 1.6.1 to 1.6.2
+- [Placeable Plants: Expanded](https://www.curseforge.com/minecraft/mc-mods/placeable-plants-expanded): v1.1 to v1.2
+- [Polytone](https://www.curseforge.com/minecraft/mc-mods/polytone): 6.9.4 to 6.9.5
+- [Rechiseled](https://www.curseforge.com/minecraft/mc-mods/rechiseled): 1.2.6 to 1.3.0
+- [Reconnectible Chains](https://www.curseforge.com/minecraft/mc-mods/reconnectible-chains): 2.6.1 to 2.7.0
+- [Redirected](https://www.curseforge.com/minecraft/mc-mods/redirected): 2.0.0 to 2.0.1
+- [ScalableLux](https://www.curseforge.com/minecraft/mc-mods/scalablelux): 0.2.0+neoforge.cd0897f to 0.3.0-alpha.0.18 devbuild for neoforge 26.1.2
+- [ShatterLib | OctoLib](https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib): 0.7.0.1 to 0.7.0.2
+- [Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d): 1.11.4 to 1.12.0
+- [Smooth Gui](https://www.curseforge.com/minecraft/mc-mods/smooth-gui): 2.1.0 to 2.1.1
+- [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks): 3.26.23.2262 to 3.26.28.2290
+- [Sophisticated Core](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core): 1.5.44.2510 to 1.5.48.2536
+- [Sophisticated Inventory Interactions](https://www.curseforge.com/minecraft/mc-mods/sophisticated-inventory-interactions): 0.1.20.237 to 0.1.21.242
+- [Sophisticated Storage](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage): 1.5.136.2255 to 1.5.139.2275
+- [Sophisticated Storage in Motion](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-in-motion): 0.10.40.399 to 0.10.41.415
+- [Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered): 1.5.2 to 1.5.5
+- [spark](https://www.curseforge.com/minecraft/mc-mods/spark): 1.10.187 (NeoForge 26.x) to 1.10.199 (NeoForge 26.3)
+- [Spider Overhaul](https://www.curseforge.com/minecraft/mc-mods/spider-overhaul): 0.1.0 to 0.1.1
+- [Starcatcher](https://www.curseforge.com/minecraft/mc-mods/starcatcher): 3.3.10.2 to 5.4
+- [Structure Essentials](https://www.curseforge.com/minecraft/mc-mods/structure-essentials-forge-fabric): 5.1 to 5.2
+- [SuperMartijn642's Core Lib](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib): 1.1.26b to 1.1.28
+- [TxniLib](https://www.curseforge.com/minecraft/mc-mods/txnilib): 2.0 to 2.1
+- [Waybound [Quests & Story]](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story): 1.0 to 2.3
+- [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones): 26.1.2.18 to 26.1.2.19
+- [wd's Selling Bin](https://www.curseforge.com/minecraft/mc-mods/wds-selling-bin): 1.6 to 2.0
+- [XaeroPlus](https://www.curseforge.com/minecraft/mc-mods/xaeroplus): 2.37.2 to 2.37.4
+- [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl): 3.9.7 to 3.9.12
+
+### Removed
+- [Interactive Foliage](https://www.curseforge.com/minecraft/mc-mods/mc2-interactive-foliage)
+- [Inventory Particles](https://www.curseforge.com/minecraft/mc-mods/inventory-particles)
+- [MoreCulling](https://www.curseforge.com/minecraft/mc-mods/moreculling)
+- [MossyLib](https://www.curseforge.com/minecraft/mc-mods/mossylib)
+- [SWAY API](https://www.curseforge.com/minecraft/mc-mods/sway)
+
+## Fixes
+- Fix crash caused by the Webbed effect (Spider Overhaul)
+- Fix crash when diving into Blood Liquid (Biomes O' Plenty)
+- Fix server crash related to zombie horse traps (Friends&Foes)
+- Fix crash when rendering buntings with Supplementaries 4.1.5 and newer (Reconnectible Chains)
+
+## Updates
+- Add six new Nether structures including the Crimson Manor, Warped Citadel, Warped Tower, Crimson Library, Giant Ribcage and Hanging Spire (MNS - Moog's Nether Structures)
+- Add three royal pale oak mega ships and the Bloody Mary pirate ship to the End, with new treasure and advancements (MES - Moog's End Structures)
+- Add constellations, fish of the day, a calendar block, fish revival from lightning, 30 new advancements, and overhauled tournaments with new scoring types (Starcatcher)
+- Add treasure maps leading to rare structures hidden in chests across the world, and advancements for discovering landmarks (MVS - Moog's Voyager Structures)

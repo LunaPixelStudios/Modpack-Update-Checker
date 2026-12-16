@@ -81,6 +81,11 @@
       "id": "v11.5",
       "releasedAt": 1797261176263,
       "updateType": "minor_breaking"
+    },
+    {
+      "id": "v12",
+      "releasedAt": 1797418602341,
+      "updateType": "minor_breaking"
     }
   ]
 }
