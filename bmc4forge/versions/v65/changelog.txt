@@ -1,0 +1,139 @@
+[Hotfix to fix configs]
+
+This update replaces FTB Quests with Waybound, a brand new questing mod! Moog's Nether Structures also got a major update, adding six new Nether structures!
+
+## Mod Changes
+
+### Added
+
+*   [Bigger End Cities](https://www.curseforge.com/minecraft/mc-mods/bigger-end-cities)
+*   [Easy Building](https://www.curseforge.com/minecraft/mc-mods/easy-building)
+*   [Embeddium](https://www.curseforge.com/minecraft/mc-mods/embeddium)
+*   [Mandala's Leagcy GUI Backround](https://www.curseforge.com/minecraft/texture-packs/mandalas-leagcy-gui-backround)
+*   [Mediumcore Gamemode](https://www.curseforge.com/minecraft/mc-mods/mediumcore-gamemode)
+*   [Modpack Changelogs](https://www.curseforge.com/minecraft/mc-mods/modpack-changelogs)
+*   [Mount UI Fix](https://www.curseforge.com/minecraft/mc-mods/mount-ui-fix)
+*   [Satisfying Buttons](https://www.curseforge.com/minecraft/mc-mods/satisfying-buttons)
+*   [Sodium Density Culling](https://www.curseforge.com/minecraft/mc-mods/sodium-density-culling)
+*   [Sodium Leaf Culling](https://www.curseforge.com/minecraft/mc-mods/sodium-leaf-culling)
+*   [Sodium/Embeddium Extras](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras)
+*   [Sodium/Embeddium Options Mod Compat](https://www.curseforge.com/minecraft/mc-mods/sodium-embeddium-options-mod-compat)
+*   [Waybound \[Quests & Story\]](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story)
+
+### Updated
+
+*   [Sweety's Items (Alex's Mobs)](https://www.curseforge.com/minecraft/texture-packs/sweetys-items-alexs-mobs): 1.0 \[1.20\] to 2.0 \[1.20\]
+*   [\[EMF\] Entity Model Features \[Fabric & Forge\]](https://www.curseforge.com/minecraft/mc-mods/entity-model-features): 3.3.12 to 3.3.16
+*   [\[ETF\] Entity Texture Features - \[Fabric & Forge\]](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric): 7.2.7 to 7.2.9
+*   [AllTheLeaks (Memory Leak Fix)](https://www.curseforge.com/minecraft/mc-mods/alltheleaks): 1.1.4 to 1.1.6
+*   [AzureLib](https://www.curseforge.com/minecraft/mc-mods/azurelib): 3.2.7 to 3.2.13
+*   [BadOptimizations](https://www.curseforge.com/minecraft/mc-mods/badoptimizations): 2.4 to 3.0
+*   [Beautiful Enchanted Books](https://www.curseforge.com/minecraft/texture-packs/beautiful-enchanted-books): 9.0 to 9.1
+*   [Bygone Nether](https://www.curseforge.com/minecraft/mc-mods/bygone-nether): Bygone Nether v1.3.2 \[1.20.x\] to \[1.20.1\] 1.4.0 Forge
+*   [Cerulean](https://www.curseforge.com/minecraft/mc-mods/cerulean): Forge 1.0.0 for 1.20.1 to 2.0.0 (Forge 1.20.1)
+*   [Chunk Activity Tracker](https://www.curseforge.com/minecraft/mc-mods/chunk-activity-tracker): ChunkActivityTracker Forge 1.0.1 for 1.20.1 to Chunk Activity Tracker 2.0.0 (Forge 1.20.1)
+*   [Cloth Config API (Fabric/Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/cloth-config): v11.1.136 to v11.1.165
+*   [Collective](https://www.curseforge.com/minecraft/mc-mods/collective): 8.82 to 8.97
+*   [Colorwheel](https://www.curseforge.com/minecraft/mc-mods/colorwheel): 1.3.2 to 1.3.3
+*   [Complementary Shaders - Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined): r5.9.3 to r5.10.1
+*   [Dark Window Bar](https://www.curseforge.com/minecraft/mc-mods/dark-window-bar): DarkWindowBar Forge 1.0.0 for 1.20.1 to Dark Window Bar 2.1.0 (Forge 1.20.1)
+*   [Despawn Tweaks](https://www.curseforge.com/minecraft/mc-mods/despawn-tweaks): DespawnTweaks Forge 1.0.0 for 1.20.1 to Despawn Tweaks 2.0.0 (Forge 1.20.1)
+*   [Distraction Free Recipes (EMI / REI / JEI)](https://www.curseforge.com/minecraft/mc-mods/distraction-free-recipes): DistractionFreeRecipes Forge 1.2.1 for 1.20.1 to Distraction Free Recipes 2.0.0 (Forge 1.20.1)
+*   [Does It Tick?](https://www.curseforge.com/minecraft/mc-mods/does-it-tick): DoesItTick Forge 1.1.4 for 1.20.1 to Does It Tick? 2.0.0 (Forge 1.20.1)
+*   [Drippy Loading Screen](https://www.curseforge.com/minecraft/mc-mods/drippy-loading-screen): v3.1.5 to v3.2.1
+*   [Early Bedtime](https://www.curseforge.com/minecraft/mc-mods/early-bedtime): EarlyBedtime Forge 1.0.0 for 1.20.1 to Early Bedtime 2.0.0 (Forge 1.20.1)
+*   [Easy Disenchanting](https://www.curseforge.com/minecraft/mc-mods/easy-disenchanting): EasyDisenchanting Forge 1.0.1 for 1.20.1 to Easy Disenchanting 2.0.0 (Forge 1.20.1)
+*   [Entity Culling Fabric/Forge](https://www.curseforge.com/minecraft/mc-mods/entityculling): 1.11 to 1.12
+*   [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches): 1.10.5-r5.9.3 to 1.11.7-r5.10.1
+*   [Every Compat (Wood Good)](https://www.curseforge.com/minecraft/mc-mods/every-compat): 2.9.29 to 2.9.30
+*   [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu): v3.9.14 to v3.11.2
+*   [Fast Async World Save\[Forge/Neo/Fabric\]](https://www.curseforge.com/minecraft/mc-mods/fast-async-world-save-forge-fabric): 2.6 to 2.7
+*   [Fast IP Ping](https://www.curseforge.com/minecraft/mc-mods/fast-ip-ping): v1.0.12 to v1.0.13
+*   [Foolproof](https://www.curseforge.com/minecraft/mc-mods/foolproof): Forge 1.0.4 for 1.20.1 to 2.0.0 (Forge 1.20.1)
+*   [Friends&Foes (Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge): 5.0.4 to 5.0.7
+*   [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib): 4.8.4 to 4.8.6
+*   [Gnetum](https://www.curseforge.com/minecraft/mc-mods/gnetum): 2.5.1 to 2.5.2
+*   [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers): 1.6.19 to 1.6.20
+*   [Hybrid API \[HAPI\]](https://www.curseforge.com/minecraft/mc-mods/hybrid-api): 1.1.3 to 1.2.1
+*   [Hybrid Aquatic](https://www.curseforge.com/minecraft/mc-mods/hybrid-aquatic): 1.7.4 to 1.7.5
+*   [Hybrid Birds](https://www.curseforge.com/minecraft/mc-mods/hybrid-birds): 1.3.0 to 1.3.4
+*   [Icon Xaero's](https://www.curseforge.com/minecraft/texture-packs/icon-xaeros): 1.22 to 1.23
+*   [Immersive Armor HUD](https://www.curseforge.com/minecraft/mc-mods/immersive-armor-hud): ImmersiveArmorHUD Forge 1.0.1 for 1.20.1 to Immersive Armor HUD 2.0.0 (Forge 1.20.1)
+*   [Immersive Messages API](https://www.curseforge.com/minecraft/mc-mods/immersive-messages-api): ImmersiveMessages Forge 1.0.18 for 1.20.1 to Immersive Messages 2.0.0 (Forge 1.20.1)
+*   [Immersive Tips](https://www.curseforge.com/minecraft/mc-mods/immersive-tips): ImmersiveTips Forge 1.0.2 for 1.20.1 to Immersive Tips 2.0.0 (Forge 1.20.1)
+*   [Iris & Oculus Search](https://www.curseforge.com/minecraft/mc-mods/iris-search): 1.8.4 to 1.9.0
+*   [Iris/Oculus Shader Folder](https://www.curseforge.com/minecraft/mc-mods/iris-shader-folder): 1.4.3 to 1.4.5
+*   [It Takes a Pillage](https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage): It Takes a Pillage v1.0.3 \[1.20.1\] to \[1.20.1\] 1.1.0 Forge
+*   [Ixeris](https://www.curseforge.com/minecraft/mc-mods/ixeris): 4.6.11 to 4.7.1
+*   [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei): 15.21.0.138 to 15.75.0.244
+*   [Kotlin for Forge](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge): 4.12 to 4.13
+*   [Loot Integrations](https://www.curseforge.com/minecraft/mc-mods/loot-integrations): 4.7 to 4.9
+*   [Mandala's Dragon Mount Refreshed](https://www.curseforge.com/minecraft/texture-packs/mandalas-dragon-mount-refreshed): v1 to v2
+*   [MES - Biomes O' Plenty Compat Pack](https://www.curseforge.com/minecraft/data-packs/mes-biomes-o-plenty-compat-pack): 4.7.0 to 4.7.1
+*   [MES - Moog's End Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures): 2.1 to 2.2
+*   [MezzConfig](https://www.curseforge.com/minecraft/mc-mods/mezzconfig): 0.6.11 to 0.7.3
+*   [Mining Speed Tooltips](https://www.curseforge.com/minecraft/mc-mods/mining-speed-tooltips): MiningSpeedTooltips Forge 1.0.0 for 1.20.1 to Mining Speed Tooltips 2.0.1 (Forge 1.20.1)
+*   [MMV - Moog's Missing Villages](https://www.curseforge.com/minecraft/mc-mods/mmv-moogs-missing-villages): 2.2 to 2.3
+*   [MNS - Moog's Nether Structures](https://www.curseforge.com/minecraft/mc-mods/mns-moogs-nether-structures): 3.1 to 3.2
+*   [Modded Omelet - Modern Spawn Eggs](https://www.curseforge.com/minecraft/texture-packs/modded-omelet): 1.7.1 to 1.7.2
+*   [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix): 5.27.91 to 5.28.9
+*   [Moog's Glow Up](https://www.curseforge.com/minecraft/mc-mods/moogs-glow-up): 2.3.0 to 2.3.2
+*   [Moog's Structure Lib (moogs\_structures)](https://www.curseforge.com/minecraft/mc-mods/moogs-structure-lib): 3.4.2 to 4.1.1
+*   [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene): 2.16.38B to 2.16.39
+*   [MVS - Moog's Voyager Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures): 5.1.3 to 5.2.0
+*   [Not Enough Animations](https://www.curseforge.com/minecraft/mc-mods/not-enough-animations): 1.12.7 to 1.12.8
+*   [Olive's Immersive Lanterns](https://www.curseforge.com/minecraft/mc-mods/immersive-lanterns): ImmersiveLanterns Forge 1.0.6 for 1.20.1 to Olive's Immersive Lanterns 2.0.0 (Forge 1.20.1)
+*   [Open Parties and Claims](https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims): 0.33.0 to 0.34.1
+*   [OpenBlocks Elevator](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator): 1.9.1 to 1.9.2
+*   [Particle Effects](https://www.curseforge.com/minecraft/mc-mods/particle-effects): v1.6 to v1.7
+*   [Polymorph](https://www.curseforge.com/minecraft/mc-mods/polymorph): 0.49.10 to 0.49.11
+*   [Redirected](https://www.curseforge.com/minecraft/mc-mods/redirected): Forge 1.0.0 for 1.20.1 to 2.0.1 (Forge 1.20.1)
+*   [Shippy Ships](https://www.curseforge.com/minecraft/mc-mods/shippy-ships): 201.25.1 FORGE/NF to 201.27.1 FORGE
+*   [Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d): 1.11.4 to 1.12.0
+*   [Smooth Movement](https://www.curseforge.com/minecraft/mc-mods/smooth-movement): 3.0 to 3.3
+*   [Sodium/Embeddium Dynamic Lights](https://www.curseforge.com/minecraft/mc-mods/dynamiclights-reforged): SodiumDynamicLights Forge 1.0.10 for 1.20.1 to Sodium Dynamic Lights 2.0.1 (Forge 1.20.1)
+*   [Sodium/Embeddium Options API](https://www.curseforge.com/minecraft/mc-mods/sodium-options-api): SodiumOptionsAPI Forge 1.0.10 for 1.20.1 to Sodium Options API 2.0.0 (Forge 1.20.1)
+*   [Structure Essentials](https://www.curseforge.com/minecraft/mc-mods/structure-essentials-forge-fabric): 5.1 to 5.2
+*   [Structure Layout Optimizer](https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer): v1.0.11 to v1.0.12
+*   [Subtle Effects](https://www.curseforge.com/minecraft/mc-mods/subtle-effects): 1.15.1-hotfix.1 to 1.15.3
+*   [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries): 3.1.44 to 3.1.45
+*   [The Brazilian Localization Project \[PT-BR\]](https://www.curseforge.com/minecraft/texture-packs/brazilian-project): 1.5.2\] to 1.6.0\]
+*   [Twilight's Flavors & Delight](https://www.curseforge.com/minecraft/mc-mods/twilights-flavors-delight): 2.2.8 to 2.2.10
+*   [TxniLib](https://www.curseforge.com/minecraft/mc-mods/txnilib): Forge 1.0.24 for 1.20.1 to 2.1.0 (Forge 1.20.1)
+*   [Van Backport Compat](https://www.curseforge.com/minecraft/mc-mods/vb-compat): 2.3 to 2.4
+*   [Villager Names](https://www.curseforge.com/minecraft/mc-mods/villager-names): 8.9 to 9.0
+*   [When Dungeons Arise - Spacing Tweaks](https://www.curseforge.com/minecraft/texture-packs/when-dungeons-arise-spacing-tweaks): \[LESS to \[MORE
+*   [XaeroPlus](https://www.curseforge.com/minecraft/mc-mods/xaeroplus): 2.37.2 to 2.37.3
+
+### Removed
+
+*   [Aether Delight (A Farmer's Delight Add-on)](https://www.curseforge.com/minecraft/mc-mods/aether-delight)
+*   [Certain Questing Additions](https://www.curseforge.com/minecraft/mc-mods/certain-questing-additions)
+*   [Explore Ruins: The Aether - Dungeons & Structures](https://www.curseforge.com/minecraft/mc-mods/explore-ruins-aether)
+*   [FTB Filter System](https://www.curseforge.com/minecraft/mc-mods/ftb-filter-system)
+*   [FTB Library (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
+*   [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge)
+*   [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge)
+*   [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat)
+*   [Leaderboards](https://www.curseforge.com/minecraft/mc-mods/leaderboards)
+*   [Modpack Update Checker](https://www.curseforge.com/minecraft/mc-mods/modpack-update-checker)
+*   [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports)
+*   [Pack Analytics](https://www.curseforge.com/minecraft/mc-mods/pack-analytics)
+*   [Quests Freeze Fix](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-freeze-fix)
+*   [Xenon](https://www.curseforge.com/minecraft/mc-mods/xenon)
+
+## Fixes
+
+*   Fix server crash when copper golem fully oxidizes (Friends&Foes)
+*   Fix multiple crashes including one from wearing GeckoLib armour with the glowing effect (GeckoLib)
+*   Fix older saved gear losing its enchantments and names (Collective)
+*   Fix server crash from accessing client-only classes (Subtle Effects)
+*   Fix crash with Storage Drawers and broken Point-Of-Interest blocks for Friends and Foes (Every Compat (Wood Good))
+*   Fix birds despawning after leaving and returning to the area (Hybrid Birds)
+
+## Updates
+
+*   Add six new Nether structures including the Crimson Manor, Warped Citadel, Warped Tower, Crimson Library, Giant Ribcage and Hanging Spire (MNS - Moog's Nether Structures)
+*   Add treasure maps in structure chests leading to rare landmarks, new railway station with extended track, and advancements for discovering structures (MVS - Moog's Voyager Structures)
+*   Add maps, new loot and advancements for End structures, with previously empty chests now holding rewards (MES - Moog's End Structures)
+*   Add dynamic colored lighting from dropped items and special entities (Complementary Shaders - Reimagined)
