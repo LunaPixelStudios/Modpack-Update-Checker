@@ -1,0 +1,26 @@
+# [Quest Update]
+
+Added new questlines for Apothic Enchanting and Sophisticated Backpacks!
+
+The Apothic Enchanting quests will take you thru the secrets of magic, delving into progression for the numerous upgrades that you can make for your enchanting setup!
+
+## Mod Changes
+
+ - 🟢 Added [Entity Culling Fabric/Forge](https://www.curseforge.com/minecraft/mc-mods/entityculling) (by tr7zw)
+ - 🟢 Added [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) (by Tschipp)
+ - 🟢 Added [Cherished Worlds](https://www.curseforge.com/minecraft/mc-mods/cherished-worlds) (by TheIllusiveC4)
+ - 🟢 Added [Client Sort](https://www.curseforge.com/minecraft/mc-mods/clientsort) (by NotRyken)
+ - 🔵 Updated 25 mods
+
+### Updates
+
+ - Updated title screen with a brand new logo!
+ - You can now bookmark items in JEI from the quest book by pressing "A" on them! ([FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge))
+
+### Fixes
+
+ - Fixed an incompatibility issue with FRAPI ([SpringLotus](https://www.curseforge.com/minecraft/mc-mods/springlotus))
+ - Fixed crashes with long distance waystones ([Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones))
+
+![img](https://i.imgur.com/DYzRqXB.jpeg)
+![img](https://i.imgur.com/7Eu57RW.png)

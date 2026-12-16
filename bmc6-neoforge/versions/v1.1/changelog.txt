@@ -1,0 +1,1 @@
+hotfix for initial release to fix issues with Curseforge export

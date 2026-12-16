@@ -1,0 +1,37 @@
+# [Performance Update]
+
+This update focuses on adding performance mods that have been vetted and tested to be stable and offer real-world improvements to the game. On top of existing performance mods in the pack like Sodium, ModernFix, and Lithium, this should make your game run a lot better! World loading speed is improved considerably with the addition of Ksyxis.
+
+This update also adds Spider Overhaul, a cute little mod that adds a few extra biome variants for spiders.
+
+## Mod Changes
+
+ - 🟢 Added [Spider Overhaul](https://www.curseforge.com/minecraft/mc-mods/spider-overhaul) (by Chybx)
+ - 🟢 Added [AsyncParticles](https://www.curseforge.com/minecraft/mc-mods/asyncparticles) (by Harvey_Husky)
+ - 🟢 Added [BadOptimizations](https://www.curseforge.com/minecraft/mc-mods/badoptimizations) (by thosea)
+ - 🟢 Added [Ksyxis](https://www.curseforge.com/minecraft/mc-mods/ksyxis) (by VidTu)
+ - 🟢 Added [Better Block Entities](https://www.curseforge.com/minecraft/mc-mods/better-block-entities) (by cseden)
+ - 🟢 Added [MoreCulling](https://www.curseforge.com/minecraft/mc-mods/moreculling) (by FX_PR0CESS)
+ - 🟢 Added [Fast Noise](https://www.curseforge.com/minecraft/mc-mods/zfastnoise) (by zenxarch)
+ - 🟢 Added [Gnetum](https://www.curseforge.com/minecraft/mc-mods/gnetum) (by decce)
+ - 🟢 Added [FastSuite](https://www.curseforge.com/minecraft/mc-mods/fastsuite) (by Shadows_of_Fire)
+ - 🟢 Added [ServerCore](https://www.curseforge.com/minecraft/mc-mods/servercore) (by Wesley8081)
+ - 🔵 Updated 32 mods
+
+### Updates
+
+ - Quest GUI improvements ([FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge))
+
+### Fixes
+
+ - Fix culling issues, performance improvements ([Entity Culling](https://www.curseforge.com/minecraft/mc-mods/entityculling))
+ - Fixed broken loot tables ([Formations Overworld](https://www.curseforge.com/minecraft/mc-mods/formations-overworld))
+ - Fixed storage chest rendering issues ([Sophisticated Storage](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage))
+ - Fixed bugs with latest Sodium version ([Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders))
+ - Fixed issues with parrots rendering ([Entity Model Features](https://www.curseforge.com/minecraft/mc-mods/entity-model-features))
+ - Fix compatibility with various mods ([NeoContinuity](https://www.curseforge.com/minecraft/mc-mods/neocontinuity))
+
+![img](https://raw.githubusercontent.com/rareshield24/myimages/refs/heads/main/lineup(1).png)
+![img](https://media.forgecdn.net/attachments/1809/653/2026-07-21_18-28-25-png.png)
+![img](https://media.forgecdn.net/attachments/description/1215753/description_c284bdd2-b30f-4a0d-be19-cc88f00f820e.png)
+![img](https://i.imgur.com/WR3dl85.gif)

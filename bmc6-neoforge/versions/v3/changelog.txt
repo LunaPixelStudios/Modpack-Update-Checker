@@ -1,0 +1,36 @@
+# [Content Update]
+
+This update adds More Villagers, End Villager outposts, and multiple QoL mods.
+
+There is now a new questline for Better Archeology! There are 7 different fossils and 4 new totems for you to collect, all with unique effects!
+
+## Mod Changes
+
+ - 🟢 Added [Client Tweaks](https://www.curseforge.com/minecraft/mc-mods/client-tweaks) (by BlayTheNinth)
+ - 🟢 Added [Map Distance Fix](https://www.curseforge.com/minecraft/mc-mods/map-distance-fix) (by MrErenK)
+ - 🟢 Added [Inventory Particles](https://www.curseforge.com/minecraft/mc-mods/inventory-particles) (by LopyTwich)
+ - 🟢 Added [Xaero's Maps x Waystones](https://www.curseforge.com/minecraft/mc-mods/xaeros-maps-x-waystones) (by Alinco8)
+ - 🟢 Added [End Villager Outpost](https://www.curseforge.com/minecraft/mc-mods/end-villager-outpost) (by SuperWarioModTeam)
+ - 🟢 Added [NBT Autocomplete](https://www.curseforge.com/minecraft/mc-mods/nbt-autocomplete) (by mt1006)
+ - 🟢 Added [Wakes Reforged](https://www.curseforge.com/minecraft/mc-mods/wakes-reforged) (by Project8gbDeRam)
+ - 🟢 Added [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers) (by SameDifferent)
+ - 🟢 Added [Blahaj - Replushed](https://www.curseforge.com/minecraft/mc-mods/blahaj-replushed) (by DaFuqsy)
+ - 🟢 Added [MossyLib](https://www.curseforge.com/minecraft/mc-mods/mossylib) (by LopyTwich)
+ - 🟢 Added [Blur+](https://www.curseforge.com/minecraft/mc-mods/blur-fabric) (by Motschen)
+ - 🔴 Removed [Easy Magic](https://www.curseforge.com/minecraft/mc-mods/easy-magic) (Incompatible with Apothic Enchanting)
+ - 🔵 Updated 34 mods
+
+### Updates
+
+ - Many overall code improvements which should reduce lag and potential crashes ([Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-neoforge))
+
+### Fixes
+
+ - Hotfixed crash when opening teleport screen ([Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones))
+ - Fixed crashes on structure generation ([YUNG's API](https://www.curseforge.com/minecraft/mc-mods/yungs-api))
+ - Fixed crash when 2 item stacks merge between 2 chunks ([Open Parties and Claims](https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims))
+
+![img](https://i.imgur.com/Kk0r4e0.png)
+![img](https://media.forgecdn.net/attachments/617/274/banner.png)
+![img](https://media.forgecdn.net/attachments/1313/361/inside-2.png)
+![img](https://media.forgecdn.net/attachments/description/1223529/description_f55d610f-8e14-4826-abe3-c3c323aabd16.jpg)

@@ -1,0 +1,34 @@
+# [Update]
+
+## Mod Changes
+
+ - 🟢 Added [Reconnectible Chains](https://www.curseforge.com/minecraft/mc-mods/reconnectible-chains) (by evanbones)
+ - 🟢 Added [Ziplines Rezipped!](https://www.curseforge.com/minecraft/mc-mods/ziplines-rezipped) (by evanbones)
+ - 🟢 Added [Wither Skeleton Tweaks](https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks) (by Shadows_of_Fire)
+ - 🟢 Added [Neo Bee Fix](https://www.curseforge.com/minecraft/mc-mods/neo-bee-fix) (by WFPhantom)
+ - 🟢 Added [Better Tridents](https://www.curseforge.com/minecraft/mc-mods/better-tridents) (by Fuzs)
+ - 🟢 Added [Easy Shulker Boxes](https://www.curseforge.com/minecraft/mc-mods/easy-shulker-boxes) (by Fuzs)
+ - 🟢 Added [Vehicle Upgrade](https://www.curseforge.com/minecraft/mc-mods/vehicle-upgrade) (by Fuzs)
+ - 🟢 Added [All The Heads](https://www.curseforge.com/minecraft/mc-mods/all-the-heads) (by Fuzs)
+ - 🔵 Updated 31 mods
+
+### Updates
+
+ - New particles for modded items ([Inventory Particles](https://www.curseforge.com/minecraft/mc-mods/inventory-particles))
+ - World gen density function optimizations ([Lithostitched](https://www.curseforge.com/minecraft/mc-mods/lithostitched))
+ - Structure spacing improvements ([Structurify](https://www.curseforge.com/minecraft/mc-mods/structurify))
+
+### Fixes
+
+ - Fixed world corruption issue ([Lithostitched](https://www.curseforge.com/minecraft/mc-mods/lithostitched))
+ - Fixed memory leak ([Balm](https://www.curseforge.com/minecraft/mc-mods/balm))
+ - Fixed crashes with enchanted items ([Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks))
+ - Fixed compatibilities with other mods ([Entity Culling Fabric/Forge](https://www.curseforge.com/minecraft/mc-mods/entityculling))
+ - Structures no longer cluster right around world spawn ([MVS - Moog's Voyager Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures))
+ - Fixed broken crosshair and camera effect rendering ([Gnetum](https://www.curseforge.com/minecraft/mc-mods/gnetum))
+ - Rendering fixes ([Particle Effects](https://www.curseforge.com/minecraft/mc-mods/particle-effects))
+
+![img](https://media.forgecdn.net/attachments/1509/672/2026-02-01_21-45-29-png.png)
+![img](https://raw.githubusercontent.com/Fuzss/modresources/main/pages/data/bettertridents/media/1.png)
+![img](https://i.imgur.com/HRVJ0xG.png)
+![img](https://raw.githubusercontent.com/Fuzss/modresources/main/pages/data/alltheheads/media/3.png)

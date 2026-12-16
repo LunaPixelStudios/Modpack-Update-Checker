@@ -1,0 +1,30 @@
+# [Worldgen Update]
+
+This update focuses on terrain generation and biomes, adding the wonderful new mod *Streams Reflowing*, which generates realistic rivers in your world!
+
+## Mod Changes
+
+ - 🟢 Added [Streams Reflowing](https://www.curseforge.com/minecraft/mc-mods/streams-reflowing) (by NiceJohn)
+ - 🟢 Added [Ecologics](https://www.curseforge.com/minecraft/mc-mods/ecologics) (by SameDifferent)
+ - 🟢 Added [Wilder Wilds](https://www.curseforge.com/minecraft/mc-mods/wilder-wilds) (by Season_Cookie)
+ - 🟢 Added [Respawning Animals](https://www.curseforge.com/minecraft/mc-mods/respawning-animals) (by Fuzs)
+ - 🟢 Added [Cushion Backport](https://www.curseforge.com/minecraft/mc-mods/cushion-backport) (by Project8gbDeRam)
+ - 🟢 Added [Glassential Renewed](https://www.curseforge.com/minecraft/mc-mods/glassential-renewed) (by big_energy)
+ - 🟢 Added [Particle Effects Reforged](https://www.curseforge.com/minecraft/mc-mods/particle-effects-reforged) (by Project8gbDeRam)
+ - 🟢 Added [Subtle Effects](https://www.curseforge.com/minecraft/mc-mods/subtle-effects) (by MincraftEinstein)
+ - 🟢 Added [BiomeSpy](https://www.curseforge.com/minecraft/mc-mods/biomespy) (by MoePus)
+ - 🟢 Added Dark Title Bar: Universal (by Beecube31)
+ - 🔵 Updated 47 mods
+
+### Fixes
+
+ - Fixed player profiles being fetched on main thread causing lags and timeouts ([Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones))
+ - Fix a bug where some chunks may be ignored ([Farsight](https://www.curseforge.com/minecraft/mc-mods/farsight))
+ - Fixed lag issues ([Loot Integrations](https://www.curseforge.com/minecraft/mc-mods/loot-integrations))
+ - Fix incompat with dynamic resources on neoforge ([MoreCulling](https://www.curseforge.com/minecraft/mc-mods/moreculling))
+ - Fixed info bar foreground flickering ([Gnetum](https://www.curseforge.com/minecraft/mc-mods/gnetum))
+
+![img](https://media.forgecdn.net/attachments/description/1581408/description_cceceab9-0b17-40ce-9a41-d8a875778260.gif)
+![img](https://i.imgur.com/jkojHDt.jpeg)
+![img](https://media.forgecdn.net/attachments/424/74/coastalupdate.jpg)
+![img](https://media.forgecdn.net/attachments/467/947/screenshot-2022-06-06-220032.png)

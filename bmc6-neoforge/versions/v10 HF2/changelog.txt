@@ -1,0 +1,26 @@
+# [Visual Update]
+
+## Mod Changes
+
+ - 🟢 Added [Living Wind](https://www.curseforge.com/minecraft/mc-mods/living-wind) (by MacatMovie)
+ - 🟢 Added [Windy Configurable](https://www.curseforge.com/minecraft/mc-mods/windy-configurable) (by MacatMovie)
+ - 🟢 Added [Particle Rain](https://www.curseforge.com/minecraft/mc-mods/particle-rain) (by PigCart)
+ - 🟢 Added [Placeable Plants Expanded](https://www.curseforge.com/minecraft/mc-mods/placeable-plants-expanded) (by MacatMovie)
+ - 🟢 Added [Interactive Foliage](https://www.curseforge.com/minecraft/mc-mods/mc2-interactive-foliage) (by Kart0)
+ - 🟢 Added [Visuality Reforged](https://www.curseforge.com/minecraft/mc-mods/visuality-reforged) (by DragonsPlus)
+ - 🟢 Added [SWAY API](https://www.curseforge.com/minecraft/mc-mods/sway) (by RazorPlay01)
+ - 🔵 Updated 40 mods
+
+### Fixes
+
+ - Fixes to Waystones ([Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones))
+ - Bug fixes with mixins applying incorrectly ([BadOptimizations](https://www.curseforge.com/minecraft/mc-mods/badoptimizations))
+ - Fix server crash with copper golems ([Friends&Foes](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge))
+ - Fixed memory leak ([Structure Layout Optimizer](https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer))
+ - Fix game crash with config files ([Gnetum](https://www.curseforge.com/minecraft/mc-mods/gnetum))
+
+![img](https://media.forgecdn.net/attachments/1625/559/screenshot00008-png.png)
+![img](https://i.ibb.co/Pz6wQKt7/Living-Wind-Showcase-Cozy-Indoor.webp)
+![img](https://media.forgecdn.net/attachments/1625/559/screenshot00008-png.png)
+![img](https://media.forgecdn.net/attachments/2044/537/sand-webp.webp)
+![img](https://media.forgecdn.net/attachments/2044/538/heavysnow-webp.webp)

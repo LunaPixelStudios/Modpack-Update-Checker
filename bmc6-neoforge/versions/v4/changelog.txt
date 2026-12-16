@@ -1,0 +1,46 @@
+# [Content Update]
+
+This update adds new mobs, a bunch of QoL mods, and includes many performance and bug fixes.
+
+JEI is also being replaced with REI, which has native support for auto-hiding the list of recipes until you search for something, clearing up the inventory menu.
+
+## Mod Changes
+
+ - 🟢 Added [Vibrant Parrots](https://www.curseforge.com/minecraft/mc-mods/vibrant-parrots) (by Fuzs)
+ - 🟢 Added [Ender Zoology](https://www.curseforge.com/minecraft/mc-mods/ender-zoology) (by Fuzs)
+ - 🟢 Added [Let Me Sleep](https://www.curseforge.com/minecraft/mc-mods/let-me-sleep) (by Fuzs)
+ - 🟢 Added [Stonecutting Upgrade](https://www.curseforge.com/minecraft/mc-mods/stonecutting-upgrade) (by Fuzs)
+ - 🟢 Added [Smooth Gui](https://www.curseforge.com/minecraft/mc-mods/smooth-gui) (by ezzenix1)
+ - 🟢 Added [Name Tag Upgrade](https://www.curseforge.com/minecraft/mc-mods/name-tag-upgrade) (by Fuzs)
+ - 🟢 Added [No Chat Restrictions](https://www.curseforge.com/minecraft/mc-mods/no-chat-restrictions) (by Aizistral)
+ - 🟢 Added [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) (by Aizistral)
+ - 🟢 Added [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control) (by Shadows_of_Fire)
+ - 🟢 Added [Async Logger](https://www.curseforge.com/minecraft/mc-mods/asynclogger) (by decce)
+ - 🟢 Added [NetherPortalFix](https://www.curseforge.com/minecraft/mc-mods/netherportalfix) (by BlayTheNinth)
+ - 🟢 Added [Not Enough Recipe Book [NERB]](https://www.curseforge.com/minecraft/mc-mods/notenoughrecipebook) (by SSKirillSS)
+ - 🟢 Added [Roughly Enough Items Fabric/Forge/NeoForge ](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) (by shedaniel)
+ - 🔴 Removed [Just Enough Items ](https://www.curseforge.com/minecraft/mc-mods/jei) (Replaced)
+ - 🔵 Updated 58 mods
+
+### Updates
+
+ - Sodium performance update, new terrain buffer allocation system, bug fixes, and support for FRAPI on NeoForge ([Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium))
+ - Added weather effects for swinging animations ([Fancy World Animations](https://www.curseforge.com/minecraft/mc-mods/fwa))
+ - Pinned quest tracker improvements ([FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge))
+
+### Fixes
+
+ - Fixed stack overflow exception with Inception backpacks ([Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks))
+ - Fixed animations becoming choppy, visibility issues ([Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones))
+ - Fixed crash ([Entity Texture Features](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric))
+ - Structure placement fixes (YUNG's Structure Mods)
+ - Fixed issue causing chunks to be saved in the wrong dimension ([Farsight](https://www.curseforge.com/minecraft/mc-mods/farsight))
+ - Fix crash when dragging the mouse to the left side of an edit box while selecting text ([Easy Anvils](https://www.curseforge.com/minecraft/mc-mods/easy-anvils))
+ - Crash fix and multiple bug fixes for ([Open Parties and Claims](https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims))
+ - Fixed an issue causing item deletion when sorting containers with stack size limits over 64 ([Client Sort](https://www.curseforge.com/minecraft/mc-mods/clientsort))
+ - Fixed Tusklin crash ([Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-neoforge))
+
+![img](https://raw.githubusercontent.com/Fuzss/modresources/main/pages/data/vibrantparrots/media/1.png)
+![img](https://raw.githubusercontent.com/Fuzss/modresources/main/pages/data/enderzoology/media/1.png)
+![img](https://cdn.modrinth.com/data/j6yrZogB/images/ac59fa07db4e35433a7f5434e32ddbb7f2a17b8f.gif)
+![img](https://imgur.com/TfttQKk.png)

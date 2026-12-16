@@ -1,0 +1,39 @@
+## Mod changes
+
+### Added
+
+ - [(Unofficial) Mandala's GUI - Dark Mode Mod Compatibility](https://www.curseforge.com/minecraft/texture-packs/unofficial-mandalas-gui-dark-mode-mod)
+ - [Cerulean](https://www.curseforge.com/minecraft/mc-mods/cerulean)
+ - [Chunk Activity Tracker](https://www.curseforge.com/minecraft/mc-mods/chunk-activity-tracker)
+ - [Dark Window Bar](https://www.curseforge.com/minecraft/mc-mods/dark-window-bar)
+ - [Despawn Tweaks](https://www.curseforge.com/minecraft/mc-mods/despawn-tweaks)
+ - [Distraction Free Recipes (EMI / REI / JEI)](https://www.curseforge.com/minecraft/mc-mods/distraction-free-recipes)
+ - [Does It Tick?](https://www.curseforge.com/minecraft/mc-mods/does-it-tick)
+ - [Early Bedtime](https://www.curseforge.com/minecraft/mc-mods/early-bedtime)
+ - [Easy Disenchanting](https://www.curseforge.com/minecraft/mc-mods/easy-disenchanting)
+ - [Foolproof](https://www.curseforge.com/minecraft/mc-mods/foolproof)
+ - [Immersive Armor HUD](https://www.curseforge.com/minecraft/mc-mods/immersive-armor-hud)
+ - [Immersive Messages API](https://www.curseforge.com/minecraft/mc-mods/immersive-messages-api)
+ - [Immersive Tips](https://www.curseforge.com/minecraft/mc-mods/immersive-tips)
+ - [Mandala's GUI - Dark mode](https://www.curseforge.com/minecraft/texture-packs/mandalas-gui-dark-mode)
+ - [Mining Speed Tooltips](https://www.curseforge.com/minecraft/mc-mods/mining-speed-tooltips)
+ - [Redirected](https://www.curseforge.com/minecraft/mc-mods/redirected)
+ - [Satisfying Buttons](https://www.curseforge.com/minecraft/mc-mods/satisfying-buttons)
+ - [Sodium Leaf Culling](https://www.curseforge.com/minecraft/mc-mods/sodium-leaf-culling)
+ - [Sodium/Embeddium Extras](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras)
+ - [Sodium/Embeddium Options API](https://www.curseforge.com/minecraft/mc-mods/sodium-options-api)
+ - [Sodium/Embeddium Options Mod Compat](https://www.curseforge.com/minecraft/mc-mods/sodium-embeddium-options-mod-compat)
+ - [Toni's Immersive Lanterns](https://www.curseforge.com/minecraft/mc-mods/immersive-lanterns)
+ - [TxniLib](https://www.curseforge.com/minecraft/mc-mods/txnilib)
+ - [Waybound [Quests & Story]](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story)
+
+### Removed
+
+ - [Client Sort](https://www.curseforge.com/minecraft/mc-mods/clientsort)
+ - [Dark Title Bar: Universal](https://www.curseforge.com/minecraft/mc-mods/dark-title-bar-universal)
+ - [FTB Filter System](https://www.curseforge.com/minecraft/mc-mods/ftb-filter-system)
+ - [FTB Library (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge)
+ - [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge)
+ - [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge)
+ - [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat)
+ - [Mindful Darkness](https://www.curseforge.com/minecraft/mc-mods/mindful-darkness)

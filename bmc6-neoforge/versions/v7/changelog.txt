@@ -1,0 +1,37 @@
+# [Minor Update]
+
+## Mod Changes
+
+ - 🟢 Added [SodiumLeafCulling-Unofficial](https://www.curseforge.com/minecraft/mc-mods/sodiumleafculling-unofficial) (by pepe_yu)
+ - 🟢 Added [Falling Leaves Plus](https://www.curseforge.com/minecraft/mc-mods/falling-leaves-plus) (by Fuzs)
+ - 🟢 Added [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) (by FreshLX)
+ - 🟢 Added [Fresh Animations Player Extension](https://www.curseforge.com/minecraft/texture-packs/fa-player-extension) (by FreshLX)
+ - 🟢 Added [Fresh Animations Extensions](https://www.curseforge.com/minecraft/texture-packs/fresh-animations-extensions) (by FreshLX)
+ - 🟢 Added [Fancy Tab Sections](https://www.curseforge.com/minecraft/mc-mods/fancy-tab-sections) (by wdiscute)
+ - 🟢 Added [LibTooltips](https://www.curseforge.com/minecraft/mc-mods/libtooltips) (by wdiscute)
+ - 🟢 Added [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend) (by FionaTheMortal)
+ - 🟢 Added [Dynamic View and Simulation Distances](https://www.curseforge.com/minecraft/mc-mods/dynamic-view) (by someaddon)
+ - 🟢 Added [Fast Better Grass](https://www.curseforge.com/minecraft/texture-packs/fast-better-grass) (by robotkoer)
+ - 🟢 Added [Torches Reimagined](https://www.curseforge.com/minecraft/texture-packs/torches-reimagined) (by FreshLX)
+ - 🟢 Added [Overgrowth](https://www.curseforge.com/minecraft/texture-packs/overgrowth) (by Hardek)
+ - 🟢 Added [ Fancy Crops](https://www.curseforge.com/minecraft/texture-packs/fancy-crops) (by bebebea_loste)
+ - 🔵 Updated 38 mods
+
+### Config Changes
+
+ - Set shaders to default to being off
+ - Disabled MoreCulling leaf culling (Sodium Leaf Culling is faster)
+ - Fixed master volume being turned off by default
+ - Moved Jade item display to the left, lowered opacity
+ - Tweaked Xaero's settings to always show entity icons on the minimap when near mobs
+
+### Fixes
+
+ - Fixed items being lost during chunk reload when using drawer controllers ([Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks))
+ - Fixed frustum culling, memory leak ([Entity Culling](https://www.curseforge.com/minecraft/mc-mods/entityculling))
+ - Fixed item actions bypassing claim protection ([Sophisticated Item Actions](https://www.curseforge.com/minecraft/mc-mods/sophisticated-item-actions))
+
+![img](https://media.forgecdn.net/attachments/803/576/meeting-720.png)
+![img](https://raw.githubusercontent.com/Fuzss/modresources/main/pages/data/fallingleavesplus/media/1.png)
+![img](https://media.forgecdn.net/attachments/description/null/description_53db002a-cdc3-4490-99bc-d9b359605f88.png)
+![img](https://media.forgecdn.net/attachments/658/353/turch.png)

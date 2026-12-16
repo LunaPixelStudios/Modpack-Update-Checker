@@ -1,0 +1,35 @@
+# [Content Update]
+
+## Mod Changes
+
+ - 🟢 Added [ChoiceTheorem's Overhauled Village](https://www.curseforge.com/minecraft/mc-mods/choicetheorems-overhauled-village) (by ChoiceTheorem)
+ - 🟢 Added [Towns and Towers](https://www.curseforge.com/minecraft/mc-mods/towns-and-towers) (by Biban_Auriu)
+ - 🟢 Added [rainbow's foliage](https://www.curseforge.com/minecraft/texture-packs/rainbows-foliage) (by thepoeticrainbow)
+ - 🟢 Added [Polytone](https://www.curseforge.com/minecraft/mc-mods/polytone) (by MehVahdJukaar)
+ - 🟢 Added [Icy's Better Horses](https://www.curseforge.com/minecraft/mc-mods/icys-better-horses) (by icywhenhot)
+ - 🟢 Added [Immersive Horse Riding](https://www.curseforge.com/minecraft/mc-mods/immersive-horse-riding) (by Project8gbDeRam)
+ - 🟢 Added [Horseman](https://www.curseforge.com/minecraft/mc-mods/horseman) (by mortuusars)
+ - 🟢 Added [Advancement Plaques [Neo/Forge]](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques) (by Grend_G)
+ - 🟢 Added [Bannerpoint](https://www.curseforge.com/minecraft/mc-mods/bannerpoint) (by pajic)
+ - 🟢 Added [Cristel Lib](https://www.curseforge.com/minecraft/mc-mods/cristel-lib) (by Cristelknight)
+ - 🟢 Added [Modonomicon](https://www.curseforge.com/minecraft/mc-mods/modonomicon) (by kli_kli)
+ - 🔵 Updated 42 mods
+
+### Updates
+
+ - Added the Sculk Spider, a new spider that hangs from ceilings using deep silk. When it detects sound twice, it will hunt down the source, inflicting the Darkness effect on its target. Sculk Spiders have a rare chance to drop Echo Shards. ([Spider Overhaul](https://www.curseforge.com/minecraft/mc-mods/spider-overhaul))
+
+### Fixes
+
+ - Fixed sound distance issue ([Sound Physics Remastered](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered))
+ - Fixed backpacks forgetting about sorting mode ([Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks))
+ - Fixed villager POIs restoring to wrong position ([Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save))
+ - Fix EMF resource packs not working properly ([Skin Layers 3D](https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d))
+ - Fixed server claiming not working ([Open Parties and Claims](https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims))
+ - Improved mod compatibility ([AsyncParticles](https://www.curseforge.com/minecraft/mc-mods/asyncparticles))
+ - Fixed random startup crash ([Starcatcher](https://www.curseforge.com/minecraft/mc-mods/starcatcher))
+
+![img](https://media.forgecdn.net/attachments/1834/274/nowwithpbr-jpg.jpg)
+![img](https://media.forgecdn.net/attachments/1756/270/2026-06-26_00-44-07-png.png)
+![img](https://media.forgecdn.net/attachments/461/701/screenshot_18.png)
+![img](https://media.forgecdn.net/attachments/510/356/village_beach_1.png)
