@@ -1,0 +1,24 @@
+# Fear Nightfal v1.0.11
+
+**Compatibility Update**
+This update introduces compatibility to textures that were missing Ashen support, mainly from other mods. It also fixes a few issues and crashes.
+
+## Changes
+
+ - A lot of texture compatibility was introduced thanks to Fasten.
+ - Added lantern quest in the tutorial
+ - Removed candle dipper quests
+ - Fixed issues with minimap
+ - Fixed crash caused by sulfur water
+ - Fixed crash in VR
+ - Fixed infusions stacking infinitely
+
+## Closed Issues
+
+ - #162, #169, #170, #174, #177, #180, #181, #182
+
+# Mods
+
+ - Added Fasten
+ - Added Ashen + Aether Support
+ - Updated Yung Structures Addon for Loot Integrations, Vivecraft, Traveler's Backpack, Supplementaries, Structure Layout Optimizer, Structure Essentials[Forge/Fabric], Starter Kit, Snow! Real Magic! ⛄ (Neo/Forge), Server Performance - Smooth Chunk Save[Forge/Fabric], Recipe Essentials[Forge/Fabric], Patchouli, Packet Fixer, Not Enough Animations, Moonlight Lib, ModernFix, Memory Settings[Neo/Forge/Fabric], Map Atlases [Forge], Lithostitched, Kiwi 🥝 (Neo/Forge), InsaneLib, ImmediatelyFast, FTB Teams (Forge), FTB Quests (Forge), FTB Library (Forge), Forgified Fabric API, Farmer's Delight, FancyMenu, Enhanced AI, Eldritch End, Eerie Music[Forge/Fabric], Dungeons Enhanced, CreativeCore, CraterLib, Crash Assistant, Corpse, Connectivity, Collective, Butchery, Biome Music[Forge/Fabric], Better chunk loading[Forge/Fabric], Accessories

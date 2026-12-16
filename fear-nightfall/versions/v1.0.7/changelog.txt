@@ -1,0 +1,16 @@
+# Fear Nightfall: Remains of Chaos v1.0.7
+
+This small update implements a few fixes, most importantly a recipe for eternal crystals, to allow to come back from the end.
+
+If you have reached the end please make sure to update as soon as possible!
+
+## Changes
+
+ - Added recipe for Eternal Crystal using Bio-Forging
+ - Added quests for finding eternal portals and getting an Eternal Crystal to come back to the Overworld as a non skippable requirement for progression
+ - Fixed default serverpack forge version
+ - Fixed broken textures from Ashen
+
+# Mods
+
+ - Updated Ashen, Ashen x FN Remains of Chaos Edition

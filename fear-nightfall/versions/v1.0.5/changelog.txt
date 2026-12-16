@@ -1,0 +1,26 @@
+# Fear Nightfall: Remains of Chaos v1.0.5
+
+This update introduces two main features:
+
+**New Gamemode: Mediumcore,** A less punishing hardcore where you lose maximum HP instead of permanently dying. You also start with half max hp!
+**Hordes:** From now on, every 5 nights a horde of monsters will attack your base, with each time being stronger. Make sure to have your defenses ready up.
+
+Along this, a few fixes and changes to some of the chaos beings' spawns.
+
+## Changes
+
+ - Added hordes, an event that happens every 5 in-game nights.
+ - The Damned now spawns after 16 nights instead of 11
+ - Added Hordes information quest in tutorial
+ - Slightly changed sanity quest
+ - Skeleton Thrasher now spawns after 6 nights instead of 4
+ - Reduced all sanity negative effects by 20%
+ - Fixed Skeleton and Zombies not spawning in caves
+
+## Mods
+
+ - Added Mediumcore Mode
+ - Added The Hordes
+ - Added JER Integration
+ - Removed Euphoria Patches (Redundant)
+ - Updated Butchery, Biomancy, AAAParticles, ModernFix, Moonlight Lib, Jade, Not Enough Animations, Skin Layers 3D, Supplementaries, ImmediatelyFast, FTB Library, Farmer's Delight, Dungeons ENhanced, The Box of Horrors, The Ink Arena, ETF, CreativeCore

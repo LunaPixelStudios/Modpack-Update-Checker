@@ -1,0 +1,16 @@
+# Fear Nightfall v1.1.0
+
+**Chapter VI - Mother of Chaos**
+
+This update introduces the final Chapter VI, featuring its final boss and the ending for Remains of Chaos. Also... same day as the 2nd trailer of GTA VI, coincidence? I think not.
+
+## Changes
+
+ - Added Chapter VI of Remains of Chaos
+ - Fixed crash when opening a quest in the IE questline
+ - Many misc fixes, ||original changelog was lost and the update was developed for a while so I lost track of many||
+
+## Mods
+
+ - Updated Teraphobia, Derelict
+ - Removed Aether & addons

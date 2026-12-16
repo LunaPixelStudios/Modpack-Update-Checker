@@ -1,0 +1,22 @@
+# Fear Nightfall: Remains of Chaos v1.0.10
+
+**Slightly un-damned & Fixes**
+This update implements plenty of fixes along with a nerf to the Damned boss.
+
+## Changes
+
+ - Added an info window on game crash for easier crash reports
+ - Reduced Damned's spawn rate by -90%
+ - Fixed invalid tasks on some quests
+ - Fixed the day count reset traps
+ - Fixed various VR related issues
+ - Fixed IE's water wheel not showing with shaders on
+ - More fixes from mod updates
+
+# Mods
+
+ - Added Crash Assistant
+ - Added Curios Compat Layer for Accessories
+ - Updated Ashen, Accessories, Biome Music[Forge/Fabric], CreativeCore, EEEAB's Mobs, Enhanced AI, Fast Async World Save[Forge/Fabric], Geophilic – Vanilla Biome Overhauls, Immersive Messages API, InsaneLib, Jade 🔍, Just Enough Immersive Multiblocks, Just Enough Items (JEI), Kiwi 🥝 (Neo/Forge), Lithostitched, Moonlight Lib, Not Enough Animations, Server Performance - Smooth Chunk Save[Forge/Fabric], Snow! Real Magic! ⛄ (Neo/Forge), Sodium/Embeddium Options API, Sons Of Sins, TxniLib, Vivecraft
+
+ - Removed Curios API

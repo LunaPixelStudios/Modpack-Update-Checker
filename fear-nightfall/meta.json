@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "hotfixesFormat": null,
+  "versions": [
+    {
+      "id": "v1.0.0",
+      "releasedAt": 1730309043740,
+      "updateType": "minor"
+    },
+    {
+      "id": "v1.0.5",
+      "releasedAt": 1731421899787,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.0.6",
+      "releasedAt": 1732144993193,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.0.7",
+      "releasedAt": 1733241967703,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.0.8",
+      "releasedAt": 1734456330493,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.0.9",
+      "releasedAt": 1736291322653,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.0.10",
+      "releasedAt": 1737449952893,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.0.11",
+      "releasedAt": 1739448243737,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.1.0",
+      "releasedAt": 1746547905183,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.1.1",
+      "releasedAt": 1749119940223,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.1.2",
+      "releasedAt": 1751690185380,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.1.3",
+      "releasedAt": 1751762447480,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.1.4",
+      "releasedAt": 1757728683363,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v1.2.0",
+      "releasedAt": 1793483849497,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v2",
+      "releasedAt": 1797461940680,
+      "updateType": "major"
+    }
+  ]
+}

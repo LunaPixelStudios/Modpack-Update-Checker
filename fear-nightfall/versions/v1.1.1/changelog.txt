@@ -1,0 +1,72 @@
+# [Major Performance and Stability Update]
+
+## Mod Changes
+
+ - 🟢 Added many Ashen compatibility resourcepacks to improve consistency of all textures (by Aim_Boot)
+ - 🟢 Added [Gallery](https://www.curseforge.com/minecraft/mc-mods/gallery) (by TeamAbnormals)
+ - 🟢 Added [Climate Rivers](https://www.curseforge.com/minecraft/mc-mods/climate-rivers) (by Fuzs)
+ - 🟢 Added [Enchantment Descriptions Compat](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions-compat) (by Cyber_Rat)
+ - 🟢 Added [Smarter Farmers](https://www.curseforge.com/minecraft/mc-mods/smarter-farmers-farmers-replant) (by MehVahdJukaar)
+ - 🟢 Added [Armor Trim Compat](https://www.curseforge.com/minecraft/mc-mods/armor-trim-compats) (by Cyber_Rat)
+ - 🟢 Added [Client Sort](https://www.curseforge.com/minecraft/mc-mods/clientsort) (by NotRyken)
+ - 🟢 Added [Farmer's Delight Cutting Compat](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-cutting-compat) (by Cyber_Rat)
+ - 🟢 Added [Simple Snowy Fix](https://www.curseforge.com/minecraft/mc-mods/simple-snowy-fix-forge-fabric) (by KostromDan)
+ - 🟢 Added [Mining Speed Tooltips](https://www.curseforge.com/minecraft/mc-mods/mining-speed-tooltips) (by Txni)
+ - 🟢 Added [Distraction Free Recipes](https://www.curseforge.com/minecraft/mc-mods/distraction-free-recipes) (by Txni)
+ - 🟢 Added [Delete Worlds To Trash](https://www.curseforge.com/minecraft/mc-mods/delete-worlds-to-trash-forge) (by Fuzs)
+ - 🟢 Added [Improved Village Placement](https://www.curseforge.com/minecraft/mc-mods/improved-village-placement) (by Apollo)
+ - 🟢 Added [Sodium/Embeddium Options Mod Compat](https://www.curseforge.com/minecraft/mc-mods/sodium-embeddium-options-mod-compat) (by Txni)
+ - 🟢 Added [Quests Kill Task Tweaks](https://www.curseforge.com/minecraft/mc-mods/quests-kill-task-tweaks) (by MuonR)
+ - 🟢 Added [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) (by Aizistral)
+ - 🟢 Added [Fast Item Frames](https://www.curseforge.com/minecraft/mc-mods/fast-item-frames) (by Fuzs)
+ - 🟢 Added [Does It Tick](https://www.curseforge.com/minecraft/mc-mods/does-it-tick) (by Txni)
+ - 🟢 Added [Particle Core](https://www.curseforge.com/minecraft/mc-mods/particle-core) (by fzzyhmstrs)
+ - 🟢 Added [Despawn Tweaks](https://www.curseforge.com/minecraft/mc-mods/despawn-tweaks) (by Txni)
+ - 🟢 Added [Cerulean](https://www.curseforge.com/minecraft/mc-mods/cerulean) (by Txni)
+ - 🟢 Added [Feature Recycler](https://www.curseforge.com/minecraft/mc-mods/feature-recycler) (by Corgi_Taco)
+ - 🟢 Added [NaNny](https://www.curseforge.com/minecraft/mc-mods/nanny) (by qther)
+ - 🟢 Added [Configured Defaults](https://www.curseforge.com/minecraft/mc-mods/configured-defaults) (by Fuzs)
+ - 🟢 Added [Night Config Fixes](https://www.curseforge.com/minecraft/mc-mods/night-config-fixes) (by Fuzs)
+ - 🟢 Added [CrashExploitFixer](https://www.curseforge.com/minecraft/mc-mods/crashexploitfixer) (by drexhd)
+ - 🟢 Added [MixinTrace Resmithed](https://www.curseforge.com/minecraft/mc-mods/mixintrace-resmithed) (by Txni)
+ - 🔴 Removed Paintings++ (Replaced)
+ - 🔴 Removed Better Fps - Render Distance (Caused user confusion)
+ - 🔴 Removed unused Aether resourcepacks
+
+### Config Changes
+
+ - Generated the ModernFix structure cache to improve chunk generation speeds
+ - Significantly improved the look of the main menu
+ - Improved quality of leaves
+ - Reduced log spam
+ - Disabled Forge version checking to improve startup times and reduce network usage
+ - Disabled BCLib's custom fog rendering which made the nether very low visibility and hard to explore
+ - Fixed load order of resourcepacks sometimes resetting
+ - Fixed some textures being broken or not appearing as intended
+ - Fixed some quests having invalid icons and images
+ - Fixed MANY keybinds that caused issues or shouldn't be unbound
+
+### Updates
+
+ - Luna World Hosting is operational again, now with EU servers! ([Luna](https://www.curseforge.com/minecraft/mc-mods/luna))
+ - Added and improved MANY textures ([Ashen](https://www.curseforge.com/minecraft/mc-mods/fasten))
+ - Added new enemies, and existing enemies now have new abilities ([The Box of Horrors](https://www.curseforge.com/minecraft/mc-mods/box-of-horrors))
+ - Added Fox Backpack ability – Grants +10% Movement Speed and a Jump Boost effect ([Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack))
+ - Added Furnace, Smoker and Blast Furnace upgrade ([Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack))
+ - Added many small things to biomes, such as dry grass on beaches and bush patches in forest/plains biomes ([Geophilic](https://www.curseforge.com/minecraft/mc-mods/geophilic))
+ - Reworked every single texture ([The Box of Horrors](https://www.curseforge.com/minecraft/mc-mods/box-of-horrors))
+ - Krampus Henchmen now knock items out of the players hand less often ([Born in Chaos](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos))
+ - Improved the appearance of all Vanilla bosses ([Boss Refreshed](https://www.curseforge.com/minecraft/mc-mods/boss-refreshed))
+ - Many new mobs can now be butchered  ([Butchery](https://www.curseforge.com/minecraft/mc-mods/butchery))
+
+### Fixes
+
+ - The Stalker instantly killing the player and breaking all armor ([Born in Chaos](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos))
+ - Many memory leaks in other mods have been fixed, improving game performance ([AllTheLeaks](https://www.curseforge.com/minecraft/mc-mods/alltheleaks))
+ - Crash when equipping a hose in a backpack ([Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack))
+ - Rare crashes when opening inventories ([Polymorph](https://www.curseforge.com/minecraft/mc-mods/polymorph))
+ - Darkness potion effect not working properly ([BadOptimizations](https://www.curseforge.com/minecraft/mc-mods/badoptimizations))
+ - Jason spawning without a texture ([The Box of Horrors](https://www.curseforge.com/minecraft/mc-mods/box-of-horrors))
+ - Being unable to skin animals with bone skinning knife ([Butchery](https://www.curseforge.com/minecraft/mc-mods/butchery))
+ - Enderman meat not being edible ([Butchery](https://www.curseforge.com/minecraft/mc-mods/butchery))
+ - Duplication bug ([Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack))

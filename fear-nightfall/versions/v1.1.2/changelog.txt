@@ -1,0 +1,49 @@
+# [Balance Update]
+
+## Mod Changes
+
+ - 🟢 Added [Forgery](https://www.curseforge.com/minecraft/mc-mods/forgery) (by unascribed)
+ - 🟢 Added [Krypton Reforged](https://www.curseforge.com/minecraft/mc-mods/krypton-reforged) (by Txni)
+ - 🟢 Added [Better World Loading ](https://www.curseforge.com/minecraft/mc-mods/better-world-loading-forge) (by h1ggsk)
+ - 🟢 Added [Underlay](https://www.curseforge.com/minecraft/mc-mods/underlay) (by Dooji)
+ - 🔴 Removed [Too Fast](https://www.curseforge.com/minecraft/mc-mods/too-fast) (Replaced)
+ - 🔴 Removed [Iris/Oculus & GeckoLib Compat](https://www.curseforge.com/minecraft/mc-mods/geckoanimfix) (No longer needed)
+ - 🔴 Removed [Custom Item Attributes ](https://www.curseforge.com/minecraft/mc-mods/cia) (Unused)
+ - 🔴 Removed [Resistance Balancer ](https://www.curseforge.com/minecraft/mc-mods/resistance-balancer) (Unused)
+ - 🔵 Updated 32 mods
+
+### Config Changes
+
+ - Configured Forgery to enable hundreds of small game tweaks. If you would like to see everything that was changed, you can press escape ingame, click “Mods”, and search “Forgery”. Click on it, and on the bottom left click Config.
+ - Positive sanity sources are now 50% more effective
+ - Negative sanity sources now drain 30% less sanity
+ - Enabled Butchery Farmers Delight compat
+ - All small mobs can now fit inside cages, including any baby mob, and mobs released from cages will never despawn
+ - All very small mobs can now fit inside jars
+ - Offset the Nature's Compass overlay by 15 to not overlap with Jade or any FPS overlays
+ - The Jade overlay now has a fully transparent background
+ - Significantly improved the layout of the ingame escape menu
+ - Added hover tooltips to the main menu
+ - Fixed Done button in Settings menu moving when window resizes
+ - Fixed crash with the Supplementaries sliding block
+ - Butchery no longer prints a message in chat on world creation
+ - Reduced amount of rows shown in JEI from 25 to 20 to reduce visual clutter
+ - Disabled the Extreme Sound Muffler button in the inventory screen while in Survival mode
+
+### Updates
+
+ - Added textures for many UI elements, items and mobs ([Ashen](https://www.curseforge.com/minecraft/mc-mods/fasten))
+ - Added many new paintings ([Ashen](https://www.curseforge.com/minecraft/mc-mods/fasten))
+ - Added ability to drink blood bottles ([Butchery](https://www.curseforge.com/minecraft/mc-mods/butchery))
+ - Major performance improvements ([Entity Culling](https://www.curseforge.com/minecraft/mc-mods/entityculling))
+
+### Fixes
+
+ - Many broken textures ([Ashen](https://www.curseforge.com/minecraft/mc-mods/fasten))
+ - Servers not shutting down fully when closed ([Pack Analytics](https://www.curseforge.com/minecraft/mc-mods/pack-analytics))
+ - Villages being very rare ([Improved Village Placement](https://www.curseforge.com/minecraft/mc-mods/improved-village-placement))
+ - Maps in item frames not loading for other players in multiplayer ([Fast Item Frames](https://www.curseforge.com/minecraft/mc-mods/fast-item-frames))
+ - Shotgun Pellets depleting unusual amounts of armor durability ([Jaden's Nether Expansion](https://www.curseforge.com/minecraft/mc-mods/jadens-nether-expansion))
+ - Roots not being plantable on wart blocks ([Jaden's Nether Expansion](https://www.curseforge.com/minecraft/mc-mods/jadens-nether-expansion))
+
+![img](https://i.postimg.cc/50nR26v0/ezgif-1478728b20dbf1.gif)

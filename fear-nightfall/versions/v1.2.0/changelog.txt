@@ -1,0 +1,50 @@
+# [Remastered Update]
+
+This Halloween brings an update to our horror modpack, Fear Nightfall. It's been over a year since this pack has had any updates, and many mods have been improved with bug fixes and new changes! Notably, one of the core mods of the pack, *Sanity: Descent Into Madness*, got a major rework.
+
+The visuals of the game have been greatly enhanced, with Ragdollified and its various addons, as well as improved blood mechanics. Mobs will be dismembered when killed, with ragdoll physics, and blood!
+
+"Ragdollified Player Revive" adds a knock-down state before death when you're near friends, letting your friends drag you back to safety, or die trying!
+
+"Spooky Doors" adds horror-game style door opening to Minecraft, letting you creak a door open slowly to see what's behind it, and "Leaning or Not" adds a leaning system for peering around corners, if you dare.
+
+Felled is replacing HT's TreeChop as an immersive tree chopping mod with real physics, and real damage!
+
+## Mod Changes
+
+ - 🟢 Added [Sanity Descent Into Madness](https://www.curseforge.com/minecraft/mc-mods/sanity-descent-into-madness) (by kozhin)
+ - 🟢 Added [Ragdollified](https://www.curseforge.com/minecraft/mc-mods/ragdollified) (by Raiiiden)
+ - 🟢 Added [Better Blood Overlay](https://www.curseforge.com/minecraft/mc-mods/better-blood-overlay) (by Tailorworksmc)
+ - 🟢 Added [Mob Amputation ](https://www.curseforge.com/minecraft/mc-mods/mob-amputation-reborn) (by Astryxion)
+ - 🟢 Added [Spooky Doors](https://www.curseforge.com/minecraft/mc-mods/spooky-doors) (by BlayTheNinth)
+ - 🟢 Added [AmputatedRagdolls](https://www.curseforge.com/minecraft/mc-mods/amputatedragdolls) (by YMhmD)
+ - 🟢 Added [SSP - Abandoned Watchtowers [Structure Spooks Series]](https://www.curseforge.com/minecraft/mc-mods/abandoned-watchtowers-ssp) (by vviabushka)
+ - 🟢 Added [Leaning Or Not](https://www.curseforge.com/minecraft/mc-mods/leaning-or-not) (by Raiiiden)
+ - 🟢 Added [Cruor](https://www.curseforge.com/minecraft/mc-mods/cruor) (by Raiiiden)
+ - 🟢 Added [Ragdollified Reactions/Toggle](https://www.curseforge.com/minecraft/mc-mods/ragdollified-reactions) (by Raiiiden)
+ - 🟢 Added [Felled ](https://www.curseforge.com/minecraft/mc-mods/felled) (by Raiiiden)
+ - 🟢 Added [Ragdollified Player Revive/Drag](https://www.curseforge.com/minecraft/mc-mods/ragdollified-player-revive-drag) (by Raiiiden)
+ - 🟢 Added [Kozhin's Lib](https://www.curseforge.com/minecraft/mc-mods/kozhins-lib) (by kozhin)
+ - 🟢 Added [Zarith](https://www.curseforge.com/minecraft/mc-mods/zarith) (by Raiiiden)
+ - 🟢 Added [Polytone](https://www.curseforge.com/minecraft/mc-mods/polytone) (by MehVahdJukaar)
+ - 🔵 Updated 91 mods
+
+### Updates
+
+ - Major updates to Sanity, including improved sleep deprivation mechanics, dynamic shaders, and multiplayer shared sanity.
+ - Chopped trees now fall with physics, be careful not to get hit by them!
+ - Huge performance improvements to Sodium and ModernFix in the last year!
+
+### Fixes
+
+ - Fixed worldgen feature cycle order crash ([Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones))
+ - Improved rendering compatibility issues ([EnhancedVisuals](https://www.curseforge.com/minecraft/mc-mods/enhancedvisuals))
+ - Fix a desync issue where a mutant zombie would vanish on the client but still be present on the server ([Mutant Monsters](https://www.curseforge.com/minecraft/mc-mods/mutant-monsters))
+ - Fixed crash with cartoon cat ([The Box of Horrors [Forge]](https://www.curseforge.com/minecraft/mc-mods/box-of-horrors))
+ - Improved crawl behaviors, fixed multiplayer desync ([Crawl on Demand](https://www.curseforge.com/minecraft/mc-mods/crawl-on-demand))
+ - Fixed client side crash and rendering issues ([Hexerei](https://www.curseforge.com/minecraft/mc-mods/hexerei))
+
+![img](https://i.imgur.com/iolo00s.png)
+![img](https://media.forgecdn.net/attachments/679/706/2023-06-17_15.png)
+![img](https://media.forgecdn.net/attachments/1359/140/one-of-the-watchtowers-in-the-forests-png.png)
+![img](https://i.imgur.com/GZh3yr3.png)

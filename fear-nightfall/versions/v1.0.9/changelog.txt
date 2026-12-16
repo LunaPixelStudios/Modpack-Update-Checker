@@ -1,0 +1,17 @@
+# Fear Nightfall: Remains of Chaos v1.0.9
+
+This update adds support for Intel Macs, the reduction of insanity effects while underwater, among other fixes.
+
+## Changes
+
+ - Intel Macbooks are now supported!
+ - Sanity now drains 100x slower when in water
+ - Fixed butchering enchants not applying to tools
+ - Fixed some carcasses not being disabled
+ - Fixed crash when in VR
+
+# Mods
+
+ - Added AllTheLeaks
+ - Removed Memory Leak Fix
+ - Updated AAAParticles, EMF, AzureLib, Better Chunk Loading, Born in Chaos, Butchery, Citadel, Connectivity, CreativeCore, Curios API (Forge/NeoForge), Fast Async World Save[Forge/Fabric], FTB Library (Forge), FTB XMod Compat, GeckoLib, Hearths, Immersive Messages API, InsaneLib, Jaden's Nether Expansion, Kiwi 🥝 (NeoForge), Lithostitched, Map Atlases [Forge], ModernFix, Moonlight Lib, Not Enough Animations, Oculus, Packet Fixer, Recipe Essentials[Forge/Fabric], Structure Layout Optimizer, Sodium/Embeddium Dynamic Lights, Sodium/Embeddium Options API, Toni's Immersive Lanterns, TxniLib, Vivecraft

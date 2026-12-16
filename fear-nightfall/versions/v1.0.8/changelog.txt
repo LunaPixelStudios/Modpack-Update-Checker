@@ -1,0 +1,18 @@
+# Fear Nightfall: Remains of Chaos v1.0.8
+
+This update introduces a new set of armor for water exploration; The Scuba Gear. Aside from this, it also features a fix for the tick crash along many other fixes.
+
+## Changes
+
+ - **If you're running a server that uses command blocks, please remove the block swap mod before updating**
+ - Added secondary quest to make the Scuba Gear
+ - Fixed traps resetting day count to 0
+ - Fixed watchdog crash of the world stuck not ticking
+ - Fixes from mod updates
+
+# Mods
+
+ - Added Block Swap
+ - Added Scuba Gear
+ - Removed Nyf's Spiders
+ - Updated EMF, ETF, AzureLib, BadOptimizations, Better chunk loading, Butchery, Connectivity, Corpse, CraterLib, CreativeCore, EEEAB's Mobs, Entity Culling, Farmer's Delight, Forgified Fabric API, Formations, FTB Library, Geophilic, Hexerei, ImmediatelyFast, InsaneLib, Jaden's Nether Expansion, Lithostitched, Loot Integration, Map Atlases, ModernFix, Moonlight Lib, Not Enough Animations, Polymorph, Smooth Chunk Save, Servercore, Simple Voice Chat, Skin layers 3d, Sodium Options API, Sound Physics Remastered, Supplementaries, Tarot Cards, The Ink Arena

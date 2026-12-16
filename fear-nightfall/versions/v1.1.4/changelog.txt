@@ -1,0 +1,67 @@
+# [Major Stability Update]
+
+## Mod Changes
+
+ - 🟢 Added [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) (by BlayTheNinth)
+ - 🟢 Added [The Rename Compat Project](https://www.curseforge.com/minecraft/texture-packs/the-rcp) (by baarondones)
+ - 🟢 Added [Abridged](https://www.curseforge.com/minecraft/mc-mods/abridged) (by Celestium)
+ - 🟢 Added [Better BetterX](https://www.curseforge.com/minecraft/texture-packs/better-betterx) (by gayaslily)
+ - 🟢 Added [Beautiful Enchanted Books](https://www.curseforge.com/minecraft/texture-packs/beautiful-enchanted-books) (by Lupin)
+ - 🟢 Added [Immersive Fixes](https://www.curseforge.com/minecraft/mc-mods/immersive-fixes) (by MelodicCougar7)
+ - 🟢 Added [Fresh Waystones Texture](https://www.curseforge.com/minecraft/texture-packs/fresh-waystones-texture) (by zozozrob_)
+ - 🟢 Added [Misc Tweaks](https://www.curseforge.com/minecraft/mc-mods/misc-tweaks) (by pajic)
+ - 🟢 Added [Modded Omelet](https://www.curseforge.com/minecraft/texture-packs/modded-omelet) (by L200)
+ - 🟢 Added [Supplementaries Compat](https://www.curseforge.com/minecraft/mc-mods/supplementaries-compat) (by Cyber_Rat)
+ - 🟢 Added [Enchantment Descriptions Compat](https://www.curseforge.com/minecraft/texture-packs/enchantment-descriptions-compat) (by Cyber_Rat)
+ - 🟢 Added [Pufferfish's Biome Dither [Fabric & Forge & NeoForge]](https://www.curseforge.com/minecraft/mc-mods/puffish-biome-dither) (by Pufferfish)
+ - 🟢 Added [Netherite Tweaks & Fixes](https://www.curseforge.com/minecraft/mc-mods/netherite-tweaks) (by lunakibby)
+ - 🟢 Added [Audio Improvements](https://www.curseforge.com/minecraft/mc-mods/audio-improvements) (by NamelessJu)
+ - 🟢 Added [Dolphin Fix](https://www.curseforge.com/minecraft/mc-mods/dolphin-fix) (by tazgirl_)
+ - 🟢 Added [Foolproof](https://www.curseforge.com/minecraft/mc-mods/foolproof) (by Txni)
+ - 🟢 Added [Passengers Portal Fix](https://www.curseforge.com/minecraft/mc-mods/passengersportalfix) (by mahmudindes)
+ - 🟢 Added [Bee Fix](https://www.curseforge.com/minecraft/mc-mods/bee-fix) (by MacTso)
+ - 🟢 Added [Longer Chat History [Forge/NeoForge/Fabric]](https://www.curseforge.com/minecraft/mc-mods/longer-chat-history) (by TheOriginalGolem)
+ - 🟢 Added [Autochef's Delight](https://www.curseforge.com/minecraft/mc-mods/autochefs-delight) (by Snownee)
+ - 🟢 Added [Item Split Bug Fix](https://www.curseforge.com/minecraft/mc-mods/item-split-bug-fix) (by iwaliner)
+ - 🟢 Added [Wither Spawn Fix [Fabric/Forge/Neoforge]](https://www.curseforge.com/minecraft/mc-mods/wither-spawn-fix) (by Joespeph)
+ - 🟢 Added [Golem Spawn Fix](https://www.curseforge.com/minecraft/mc-mods/golem-spawn-fix) (by bo_bo0)
+ - 🟢 Added Quark x Farmer's Delight Bark Cutting Compat (by DJBaphomet)
+ - 🟢 Added [NaNny Reforked](https://www.curseforge.com/minecraft/mc-mods/nanny-reforked) (by adam98991)
+ - 🔴 Removed [NaNny ](https://www.curseforge.com/minecraft/mc-mods/nanny) (Replaced)
+ - 🔴 Removed [YUNG's Bridges ](https://www.curseforge.com/minecraft/mc-mods/yungs-bridges) (Replaced)
+ - 🔵 Updated 45 mods
+
+### Config Changes
+
+ - Fixed end generation being very square and end cities being hard to find due to BetterEnd glitch (Thanks liangmoe!)
+ - Enabled Structure Essentials automatic biome compatiblity
+ - Prevented issue where chests would randomly become unsortable
+ - Animals will now follow you when you hold out the food used to breed them
+ - Increased default brightness setting by 5%
+ - Properly enabled the Farmers Delight Cutting Compat datapack
+ - Regenerated the ModernFix structure cache for improved performance
+
+### Updates
+
+ - Added 16 new blocks and 9 new structures ([Horror Elements](https://www.curseforge.com/minecraft/mc-mods/horror-elements-mod))
+ - Added 5 new structures ([Formations Overworld](https://www.curseforge.com/minecraft/mc-mods/formations-overworld))
+ - Added Soul Steel doors, trapdoors, and lanterns (Sons of Sins)
+ - Added seven new structures to The End ([MES - Moog's End Structures](https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures))
+ - Added and tweaked many mob animations ([Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations))
+ - Massively reworked many potion effects for improved compatibility and gameplay smoothness ([Born in Chaos](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos))
+ - Endermen will now teleport the target close to them if they can't reach or see them for a few seconds ([Enhanced AI](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai))
+ - Zombies are now able to pick up some mobs and throw them at you ([Enhanced AI](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai))
+ - Some mobs can now sprint towards players when close range ([Enhanced AI](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai))
+ - Improved audio quality in bad network conditions ([Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat))
+ - Easters eggs now have a rare chance of dropping when killing rabbits ([Born in Chaos](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos))
+
+### Fixes
+
+ - Many memory leaks present in other mods ([AllTheLeaks](https://www.curseforge.com/minecraft/mc-mods/alltheleaks))
+ - Item duplication issue related to the Crafting Upgrade ([Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack))
+ - Carpets and other random blocks sometimes appearing floating in the sky ([Underlay](https://www.curseforge.com/minecraft/mc-mods/underlay))
+
+![img](https://media.forgecdn.net/attachments/1276/76/blend_ba3-png.png)
+![img](https://media.forgecdn.net/attachments/1234/979/f65f3d32e5c137097467782b93b12b81e3dae9b0.png)
+![img](https://cdn.modrinth.com/data/ThFWvdF1/images/48b2eec4add08c3f3659bcc0b707eec203bdb345.png)
+![img](https://cdn.modrinth.com/data/tb5O1ssC/images/51acc70652227f8b4ecbda83872098f9104d4449.png)
