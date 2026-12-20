@@ -75,7 +75,7 @@
     {
       "id": "v2",
       "releasedAt": 1797461940680,
-      "updateType": "major"
+      "updateType": "minor_breaking"
     }
   ]
 }
