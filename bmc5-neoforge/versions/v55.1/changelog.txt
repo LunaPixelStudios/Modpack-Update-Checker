@@ -1,0 +1,13 @@
+Hotfix to fix a crashing issue.
+
+## Mod Changes
+
+### Added
+- [Iris & Oculus Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions)
+- [Sodium x Accessories render fix](https://www.curseforge.com/minecraft/mc-mods/sodium-x-accessories-render-fix)
+
+### Updated
+- [Olive's Immersive Lanterns](https://www.curseforge.com/minecraft/mc-mods/immersive-lanterns): 2.0.1 to 2.0.3
+
+### Removed
+- [ScalableLux](https://www.curseforge.com/minecraft/mc-mods/scalablelux)
