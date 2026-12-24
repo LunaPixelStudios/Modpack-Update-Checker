@@ -1,0 +1,46 @@
+### [Stability Update]
+This is a small update to fix some major crashes, most notably an ongoing crash with Intel GPU drivers.
+
+The pack is also now compatible with Create; we're not adding Create, but many users add it themselves, and it's been crashing with Galosphere. That is now fixed. Other addons are untested, so modify packs at your own risk.
+
+## Mod Changes
+
+### Added
+- [Twilight Forest Intel Fix](https://www.curseforge.com/minecraft/mc-mods/twilight-forest-intel-fix)
+- [Create Galosphere Fix](https://www.curseforge.com/minecraft/data-packs/create-galosphere-fix)
+
+### Updated
+- [[EMF] Entity Model Features [Fabric & Forge]](https://www.curseforge.com/minecraft/mc-mods/entity-model-features): 3.3.16 to 3.3.17
+- [[ETF] Entity Texture Features - [Fabric & Forge]](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric): 7.2.10 to 7.2.11
+- [AzureLib](https://www.curseforge.com/minecraft/mc-mods/azurelib): 3.2.14 to 3.2.16
+- [BaguetteLib](https://www.curseforge.com/minecraft/mc-mods/baguettelib): 2.0.7 to 2.0.9
+- [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on): 2.1.2.7 to 2.1.6
+- [Collective](https://www.curseforge.com/minecraft/mc-mods/collective): 9.2 to 9.8
+- [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard): 4.2 to 4.4
+- [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches): 1.11.7 to 1.11.8
+- [Every Compat (Wood Good)](https://www.curseforge.com/minecraft/mc-mods/every-compat): 2.9.30 to 2.9.31
+- [Friends&Foes (Forge/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge): 5.0.8 to 5.0.9
+- [Immersive Messages API](https://www.curseforge.com/minecraft/mc-mods/immersive-messages-api): 2.0.0 to 2.0.1
+- [Iris & Oculus Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions): 1.5.2 to 1.6.6
+- [MezzConfig](https://www.curseforge.com/minecraft/mc-mods/mezzconfig): 0.7.4 to 0.7.6
+- [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix): 5.28.10 to 5.29.1
+- [Moog's Structure Lib (moogs_structures)](https://www.curseforge.com/minecraft/mc-mods/moogs-structure-lib): 4.1.1 to 4.1.2
+- [Moonlight Lib](https://www.curseforge.com/minecraft/mc-mods/selene): 2.16.39 to 2.16.40
+- [Olive's Immersive Lanterns](https://www.curseforge.com/minecraft/mc-mods/immersive-lanterns): 2.0.1 to 2.0.3
+- [Particle Effects](https://www.curseforge.com/minecraft/mc-mods/particle-effects): v2.0.0 to v2.0.1
+- [Ping Wheel](https://www.curseforge.com/minecraft/mc-mods/ping-wheel): v1.12 to v1.13
+- [Sinytra Connector](https://www.curseforge.com/minecraft/mc-mods/sinytra-connector): beta.49 to beta.46
+- [Sodium Leaf Culling](https://www.curseforge.com/minecraft/mc-mods/sodium-leaf-culling): 2.0.1 to 2.0.2
+- [Sodium/Embeddium Extras](https://www.curseforge.com/minecraft/mc-mods/magnesium-extras): 2.0.1 to 2.0.2
+- [Underlay](https://www.curseforge.com/minecraft/mc-mods/underlay): v1.0.5 to v1.0.6
+- [Villages&Pillages](https://www.curseforge.com/minecraft/mc-mods/villages-and-pillages): 2.0.0 to 2.0.1
+- [Wakes Reforged](https://www.curseforge.com/minecraft/mc-mods/wakes-reforged): 1.4.1 to 1.4.2
+
+## Fixes
+- Fix crash when a citadel generates in the Nether (Friends&Foes)
+- Fix desyncs and crashes from carry data when used with mods such as ModernFix (Carry On)
+- Fix flickering texture streaks across the screen (Iris & Oculus Additions)
+- Fix random and emissive textures not working on some block entities ([ETF] Entity Texture Features)
+- Fix trees looking hollow with shaders on in solid leaf modes (Sodium Leaf Culling)
+- Fix replaced spawner mobs not counting towards the spawner's mob limit (Collective)
+- Fix lanterns sometimes rendering twice (Olive's Immersive Lanterns)
