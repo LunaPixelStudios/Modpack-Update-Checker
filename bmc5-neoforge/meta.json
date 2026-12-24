@@ -1,316 +1,321 @@
 {
-    "schemaVersion": 1,
-    "hotfixesFormat": null,
-    "versions": [
-      {
-        "id": "v1",
-        "releasedAt": 1721566760000,
-        "updateType": "minor"
-      },
-      {
-        "id": "v2",
-        "releasedAt": 1723998111000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v3",
-        "releasedAt": 1724650899000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v4",
-        "releasedAt": 1725602579000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v5",
-        "releasedAt": 1726637987000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v6",
-        "releasedAt": 1727278800000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v6.5",
-        "releasedAt": 1727471700000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v7",
-        "releasedAt": 1728053160000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v7.5",
-        "releasedAt": 1728664800000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v8",
-        "releasedAt": 1729261500000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v9",
-        "releasedAt": 1729872180000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v9.5",
-        "releasedAt": 1730091600000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v10",
-        "releasedAt": 1731243600000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v11",
-        "releasedAt": 1732457100000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v11.5",
-        "releasedAt": 1732827000000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v12",
-        "releasedAt": 1733623500000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v12.5",
-        "releasedAt": 1734227100000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v14",
-        "releasedAt": 1736606540000,
-        "updateType": "minor_brdeaking"
-      },
-      {
-        "id": "v15",
-        "releasedAt": 1737202874000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v16",
-        "releasedAt": 1737860263000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v17",
-        "releasedAt": 1738391129000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v18",
-        "releasedAt": 1739113863000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v19",
-        "releasedAt": 1739634998000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v20",
-        "releasedAt": 1740233590000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v21",
-        "releasedAt": 1740839723000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v22",
-        "releasedAt": 1741707304000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v22.5",
-        "releasedAt": 1741906083000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v23",
-        "releasedAt": 1742013281000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v24",
-        "releasedAt": 1742616269000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v25",
-        "releasedAt": 1743224274000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v26",
-        "releasedAt": 1743821927000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v27",
-        "releasedAt": 1744432223000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v27.5",
-        "releasedAt": 1745036368000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v28",
-        "releasedAt": 1746240762000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v29",
-        "releasedAt": 1747373715000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v30",
-        "releasedAt": 1748225494000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v31",
-        "releasedAt": 1749441528000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v32",
-        "releasedAt": 1749702771000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v33",
-        "releasedAt": 1750566702000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v34",
-        "releasedAt": 1751091322000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v35",
-        "releasedAt": 1752468836000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v36",
-        "releasedAt": 1754103747000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v37",
-        "releasedAt": 1755491691000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v38",
-        "releasedAt": 1756787241000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v39",
-        "releasedAt": 1757900058000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v40",
-        "releasedAt": 1758938298000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v41",
-        "releasedAt": 1760231321000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v42",
-        "releasedAt": 1761003795000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v43",
-        "releasedAt": 1762572557000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v44",
-        "releasedAt": 1762824837000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v45",
-        "releasedAt": 1765690475000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v46",
-        "releasedAt": 1767603645000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v46.5",
-        "releasedAt": 1767750988000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v47",
-        "releasedAt": 1768197355000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v48",
-        "releasedAt": 1772252668000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v48.5",
-        "releasedAt": 1772502975000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v49",
-        "releasedAt": 1775183209000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v50",
-        "releasedAt": 1777527022000,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v51",
-        "releasedAt": 1782721233330,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v52",
-        "releasedAt": 1786144555080,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v53",
-        "releasedAt": 1788843984257,
-        "updateType": "minor_breaking"
-      },
-      {
-        "id": "v54",
-        "releasedAt": 1793257251080,
-        "updateType": "minor_breaking"
-      }
-    ]
-  }
+  "schemaVersion": 1,
+  "hotfixesFormat": null,
+  "versions": [
+    {
+      "id": "v1",
+      "releasedAt": 1721566760000,
+      "updateType": "minor"
+    },
+    {
+      "id": "v2",
+      "releasedAt": 1723998111000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v3",
+      "releasedAt": 1724650899000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v4",
+      "releasedAt": 1725602579000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v5",
+      "releasedAt": 1726637987000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v6",
+      "releasedAt": 1727278800000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v6.5",
+      "releasedAt": 1727471700000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v7",
+      "releasedAt": 1728053160000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v7.5",
+      "releasedAt": 1728664800000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v8",
+      "releasedAt": 1729261500000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v9",
+      "releasedAt": 1729872180000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v9.5",
+      "releasedAt": 1730091600000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v10",
+      "releasedAt": 1731243600000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v11",
+      "releasedAt": 1732457100000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v11.5",
+      "releasedAt": 1732827000000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v12",
+      "releasedAt": 1733623500000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v12.5",
+      "releasedAt": 1734227100000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v14",
+      "releasedAt": 1736606540000,
+      "updateType": "minor_brdeaking"
+    },
+    {
+      "id": "v15",
+      "releasedAt": 1737202874000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v16",
+      "releasedAt": 1737860263000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v17",
+      "releasedAt": 1738391129000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v18",
+      "releasedAt": 1739113863000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v19",
+      "releasedAt": 1739634998000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v20",
+      "releasedAt": 1740233590000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v21",
+      "releasedAt": 1740839723000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v22",
+      "releasedAt": 1741707304000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v22.5",
+      "releasedAt": 1741906083000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v23",
+      "releasedAt": 1742013281000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v24",
+      "releasedAt": 1742616269000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v25",
+      "releasedAt": 1743224274000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v26",
+      "releasedAt": 1743821927000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v27",
+      "releasedAt": 1744432223000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v27.5",
+      "releasedAt": 1745036368000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v28",
+      "releasedAt": 1746240762000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v29",
+      "releasedAt": 1747373715000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v30",
+      "releasedAt": 1748225494000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v31",
+      "releasedAt": 1749441528000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v32",
+      "releasedAt": 1749702771000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v33",
+      "releasedAt": 1750566702000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v34",
+      "releasedAt": 1751091322000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v35",
+      "releasedAt": 1752468836000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v36",
+      "releasedAt": 1754103747000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v37",
+      "releasedAt": 1755491691000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v38",
+      "releasedAt": 1756787241000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v39",
+      "releasedAt": 1757900058000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v40",
+      "releasedAt": 1758938298000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v41",
+      "releasedAt": 1760231321000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v42",
+      "releasedAt": 1761003795000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v43",
+      "releasedAt": 1762572557000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v44",
+      "releasedAt": 1762824837000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v45",
+      "releasedAt": 1765690475000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v46",
+      "releasedAt": 1767603645000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v46.5",
+      "releasedAt": 1767750988000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v47",
+      "releasedAt": 1768197355000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v48",
+      "releasedAt": 1772252668000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v48.5",
+      "releasedAt": 1772502975000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v49",
+      "releasedAt": 1775183209000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v50",
+      "releasedAt": 1777527022000,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v51",
+      "releasedAt": 1782721233330,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v52",
+      "releasedAt": 1786144555080,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v53",
+      "releasedAt": 1788843984257,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v54",
+      "releasedAt": 1793257251080,
+      "updateType": "minor_breaking"
+    },
+    {
+      "id": "v55",
+      "releasedAt": 1798080157631,
+      "updateType": "minor_breaking"
+    }
+  ]
+}
