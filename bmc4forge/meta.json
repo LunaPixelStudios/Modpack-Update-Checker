@@ -324,6 +324,11 @@
       "id": "v67",
       "releasedAt": 1798152869559,
       "updateType": "minor_breaking"
+    },
+    {
+      "id": "v67.1",
+      "releasedAt": 1798586088673,
+      "updateType": "minor"
     }
   ]
 }

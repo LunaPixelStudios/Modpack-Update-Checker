@@ -1,0 +1,16 @@
+Hotfix for four crashing issues.
+
+- Fixed a Java crash in Embeddium's chunk code that could happen at random while playing.
+- Fixed the crash when adding Create, caused by Galosphere.
+- Fixed a crash on some AMD graphics drivers while loading shaders.
+- Fixed crashes in Easy Building when used with some other mods.
+
+## Mod Changes
+
+### Added
+- [Embeddium Java Crash Fix](https://www.curseforge.com/minecraft/mc-mods/embeddium-java-crash-fix)
+
+### Updated
+- [Easy Building](https://www.curseforge.com/minecraft/mc-mods/easy-building): 1.0.0 to 1.0.2
+- [Iris & Oculus Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions): 1.6.6 to 1.6.10
+- [Sodium/Embeddium Options API](https://www.curseforge.com/minecraft/mc-mods/sodium-options-api): 2.2.0 to 2.2.1
